@@ -1,0 +1,125 @@
+{
+  "id": "18d3a000000afef5",
+  "historyId": "9003",
+  "messages": [
+    {
+      "id": "18d4000000165f5e",
+      "threadId": "18d3a000000afef5",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Wei, I'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting",
+      "internalDate": "1799178480000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maya Chen <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "wei@montroyalseed.vc"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 05 Jan 2027 14:48:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0014.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Wei,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d400000017f877",
+      "threadId": "18d3a000000afef5",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Maya, I'm away that week, unfortunately. I've cc'd my colleague Rémi Côté, who covers our pre-seed investments and wo",
+      "internalDate": "1799416080000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Wei Ferreira <wei@montroyalseed.vc>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Cc",
+            "value": "Rémi Côté <remi.cote@montroyalseed.vc>"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 08 Jan 2027 08:48:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0015.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Maya,\n\nI'm away that week, unfortunately. I've cc'd my colleague Rémi Côté, who covers our pre-seed investments and would be a great judge in my place.\n\nWei Ferreira\nAssociate, Mont-Royal Seed"
+        }
+      }
+    },
+    {
+      "id": "18d4000000199190",
+      "threadId": "18d3a000000afef5",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Thanks Wei! Happy to step in. See you on the 11th. Rémi Côté Associate, Mont-Royal Seed",
+      "internalDate": "1799426880000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Rémi Côté <remi.cote@montroyalseed.vc>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Cc",
+            "value": "Wei Ferreira <wei@montroyalseed.vc>"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 08 Jan 2027 11:48:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0016.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Thanks Wei! Happy to step in. See you on the 11th.\n\nRémi Côté\nAssociate, Mont-Royal Seed"
+        }
+      }
+    }
+  ]
+}

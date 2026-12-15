@@ -1,0 +1,44 @@
+{
+  "id": "18d3a0000008d227",
+  "historyId": "9001",
+  "messages": [
+    {
+      "id": "18d40000011143b3",
+      "threadId": "18d3a0000008d227",
+      "labelIds": [
+        "INBOX",
+        "UNREAD"
+      ],
+      "snippet": "Scarlet Pitch has 12 new registrations this week. 74 guests are going.",
+      "internalDate": "1802097000000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Luma <notifications@luma.com>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Weekly update: Scarlet Pitch"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 08 Feb 2027 09:30:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0171.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Scarlet Pitch has 12 new registrations this week. 74 guests are going."
+        }
+      }
+    }
+  ]
+}

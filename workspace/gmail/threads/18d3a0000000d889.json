@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000000d889",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000916be3",
+      "threadId": "18d3a0000000d889",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Antoine, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), ",
+      "internalDate": "1799771100000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "aroy@braidhealth.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 12 Jan 2027 11:25:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0091.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Antoine,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Braid Health to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d40000009304fc",
+      "threadId": "18d3a0000000d889",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Léo, Yes, Braid Health would love to pitch. We'll have the deck ready by the deadline. Antoine Roy CEO, Braid Health",
+      "internalDate": "1799954700000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Antoine Roy <aroy@braidhealth.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 14 Jan 2027 14:25:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0092.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Léo,\n\nYes, Braid Health would love to pitch. We'll have the deck ready by the deadline.\n\nAntoine Roy\nCEO, Braid Health"
+        }
+      }
+    }
+  ]
+}

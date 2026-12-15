@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000070226",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d40000005fe1dc",
+      "threadId": "18d3a00000070226",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Nicolas, I'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hos",
+      "internalDate": "1799515020000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maya Chen <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "nicolas@harbourline.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 09 Jan 2027 12:17:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0060.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Nicolas,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000617af5",
+      "threadId": "18d3a00000070226",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Maya, I'm writing on behalf of Nicolas Bélanger, who would be glad to judge Scarlet Pitch on February 11. Please send",
+      "internalDate": "1799626620000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Daniel Haddad <daniel@harbourline.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 10 Jan 2027 19:17:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0061.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Maya,\n\nI'm writing on behalf of Nicolas Bélanger, who would be glad to judge Scarlet Pitch on February 11. Please send any details to me and I'll make sure they land in the calendar.\n\nBest,\nDaniel Haddad\nExecutive Assistant to Nicolas Bélanger, Harbourline Ventures"
+        }
+      }
+    }
+  ]
+}

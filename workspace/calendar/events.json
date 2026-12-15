@@ -1,0 +1,205 @@
+{
+  "kind": "calendar#events",
+  "summary": "MVC Events",
+  "timeZone": "America/Toronto",
+  "items": [
+    {
+      "id": "mvcev0001",
+      "status": "confirmed",
+      "summary": "Events team meeting",
+      "description": "",
+      "location": "Google Meet",
+      "start": {
+        "dateTime": "2027-01-12T20:00:00-05:00",
+        "timeZone": "America/Toronto"
+      },
+      "end": {
+        "dateTime": "2027-01-12T21:00:00-05:00",
+        "timeZone": "America/Toronto"
+      },
+      "organizer": {
+        "email": "events@mcgillventures.ca"
+      },
+      "recurrence": [
+        "RRULE:FREQ=WEEKLY;BYDAY=TU"
+      ]
+    },
+    {
+      "id": "mvcev0002",
+      "status": "confirmed",
+      "summary": "Winter Founders Mixer",
+      "description": "",
+      "location": "Sawa House",
+      "start": {
+        "dateTime": "2027-02-04T18:00:00-05:00",
+        "timeZone": "America/Toronto"
+      },
+      "end": {
+        "dateTime": "2027-02-04T21:00:00-05:00",
+        "timeZone": "America/Toronto"
+      },
+      "organizer": {
+        "email": "events@mcgillventures.ca"
+      }
+    },
+    {
+      "id": "mvcev0003",
+      "status": "confirmed",
+      "summary": "Scarlet Pitch: setup",
+      "description": "",
+      "location": "BDC Espace, Salle Atrium",
+      "start": {
+        "dateTime": "2027-02-11T16:00:00-05:00",
+        "timeZone": "America/Toronto"
+      },
+      "end": {
+        "dateTime": "2027-02-11T17:00:00-05:00",
+        "timeZone": "America/Toronto"
+      },
+      "organizer": {
+        "email": "events@mcgillventures.ca"
+      }
+    },
+    {
+      "id": "mvcev0004",
+      "status": "confirmed",
+      "summary": "Scarlet Pitch 2027",
+      "description": "Judges calendar hold. Agenda in the Event Logistics doc.",
+      "location": "BDC Espace, Salle Atrium",
+      "start": {
+        "dateTime": "2027-02-11T17:00:00-05:00",
+        "timeZone": "America/Toronto"
+      },
+      "end": {
+        "dateTime": "2027-02-11T20:00:00-05:00",
+        "timeZone": "America/Toronto"
+      },
+      "organizer": {
+        "email": "events@mcgillventures.ca"
+      },
+      "attendees": [
+        {
+          "email": "laura@pinecrestfund.vc",
+          "displayName": "Laura Mensah",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "hana@copperleaf.ca",
+          "displayName": "Hana Cloutier",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "kevin@lachinegrowth.vc",
+          "displayName": "Kevin Menon",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "osilva@boreal.ca",
+          "displayName": "Omar Silva",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "ravi@fieldstonevc.ca",
+          "displayName": "Ravi Gauthier",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sofia.cote@keystoneangels.ca",
+          "displayName": "Sofia Côté",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "jmenon@riviere.vc",
+          "displayName": "Julia Menon",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "chloe@ironbarkvc.com",
+          "displayName": "Chloé Paquette",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "noemie@quarry.vc",
+          "displayName": "Noémie Mensah",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "nicolas@harbourline.ca",
+          "displayName": "Nicolas Bélanger",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "jerome@verdun.vc",
+          "displayName": "Jérôme Boucher",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "tlambert@fieldstonevc.ca",
+          "displayName": "Thomas Lambert",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sarah@boreal.ca",
+          "displayName": "Sarah Paquette",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "ygagnon@outremont.ca",
+          "displayName": "Yusuf Gagnon",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "camille@basalt.com",
+          "displayName": "Camille Nguyen",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "fatima.novak@harbourline.ca",
+          "displayName": "Fatima Novak",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "amelie.patel@glacier.ca",
+          "displayName": "Amélie Patel",
+          "responseStatus": "accepted"
+        }
+      ]
+    },
+    {
+      "id": "mvcev0005",
+      "status": "confirmed",
+      "summary": "Women in VC: pick venue",
+      "description": "",
+      "location": "Google Meet",
+      "start": {
+        "dateTime": "2027-02-12T19:00:00-05:00",
+        "timeZone": "America/Toronto"
+      },
+      "end": {
+        "dateTime": "2027-02-12T19:30:00-05:00",
+        "timeZone": "America/Toronto"
+      },
+      "organizer": {
+        "email": "events@mcgillventures.ca"
+      }
+    },
+    {
+      "id": "mvcev0006",
+      "status": "confirmed",
+      "summary": "Women in VC Night",
+      "description": "60-100 guests. Details in #events-2026.",
+      "location": "Venue TBD",
+      "start": {
+        "dateTime": "2027-03-11T18:00:00-05:00",
+        "timeZone": "America/Toronto"
+      },
+      "end": {
+        "dateTime": "2027-03-11T21:00:00-05:00",
+        "timeZone": "America/Toronto"
+      },
+      "organizer": {
+        "email": "events@mcgillventures.ca"
+      }
+    }
+  ]
+}

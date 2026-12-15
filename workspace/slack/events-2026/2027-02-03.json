@@ -1,0 +1,17 @@
+[
+  {
+    "type": "message",
+    "user": "U0ASCLEO1",
+    "text": "Nordvik Bio asked if they can pitch first, Jasper has a flight at 8:30",
+    "ts": "1801707240.000000",
+    "thread_ts": "1801707240.000000",
+    "reply_count": 1
+  },
+  {
+    "type": "message",
+    "user": "U0DIRIRIS",
+    "text": "ya that's fine, move them to first",
+    "ts": "1801708800.000000",
+    "thread_ts": "1801707240.000000"
+  }
+]

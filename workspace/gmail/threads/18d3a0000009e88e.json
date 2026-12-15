@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000009e88e",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000949e15",
+      "threadId": "18d3a0000009e88e",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Amélie, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), a",
+      "internalDate": "1800028080000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "amelie@quillon.ai"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 15 Jan 2027 10:48:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0093.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Amélie,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Quillon to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d400000096372e",
+      "threadId": "18d3a0000009e88e",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Count us in. No need to convince us twice. Amélie Côté CEO & Co-founder, Quillon",
+      "internalDate": "1800031680000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Amélie Côté <amelie@quillon.ai>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 15 Jan 2027 11:48:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0094.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Count us in. No need to convince us twice.\n\nAmélie Côté\nCEO & Co-founder, Quillon"
+        }
+      }
+    }
+  ]
+}

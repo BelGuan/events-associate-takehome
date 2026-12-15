@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000000f778",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000de2093",
+      "threadId": "18d3a0000000f778",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Marie-Ève, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm)",
+      "internalDate": "1800204180000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "marieeve.fournier@arboranalytics.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 17 Jan 2027 11:43:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0139.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Marie-Ève,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Arbor Analytics to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000dfb9ac",
+      "threadId": "18d3a0000000f778",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "We'd love to, but our CEO is in San Francisco that week. Maybe next semester? Marie-Ève Fournier Founder, Arbor Analytic",
+      "internalDate": "1800531780000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Marie-Ève Fournier <marieeve.fournier@arboranalytics.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "RE: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 21 Jan 2027 06:43:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0140.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "We'd love to, but our CEO is in San Francisco that week. Maybe next semester?\n\nMarie-Ève Fournier\nFounder, Arbor Analytics\n\nSent from my iPhone"
+        }
+      }
+    }
+  ]
+}

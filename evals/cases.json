@@ -1,0 +1,6 @@
+[
+  {
+    "request": "Who are our judges tomorrow?",
+    "expect": "TODO: what correct looks like, in a form evals/run.py can check"
+  }
+]

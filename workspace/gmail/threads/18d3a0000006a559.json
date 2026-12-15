@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000006a559",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d40000007b0c85",
+      "threadId": "18d3a0000006a559",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Yusuf, I'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosti",
+      "internalDate": "1799360040000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maya Chen <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "ygagnon@outremont.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 07 Jan 2027 17:14:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0077.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Yusuf,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d40000007ca59e",
+      "threadId": "18d3a0000006a559",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Wouldn't miss it. Send over the details when you have them. Yusuf Gagnon Senior Associate, Outremont Capital Sent from m",
+      "internalDate": "1799838840000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Yusuf Gagnon <ygagnon@outremont.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Wed, 13 Jan 2027 06:14:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0078.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Wouldn't miss it. Send over the details when you have them.\n\nYusuf Gagnon\nSenior Associate, Outremont Capital\n\nSent from my iPhone"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "id": "1scarletpitch2027judgesou000",
+      "title": "judges outreach",
+      "mimeType": "application/vnd.google-apps.spreadsheet",
+      "path": "drive/MVC Events 2026-27/Scarlet Pitch 2027/judges outreach.csv",
+      "owner": "maya.chen@mail.mcgill.ca",
+      "modifiedTime": "2027-02-01T15:20:00Z"
+    },
+    {
+      "id": "1scarletpitch2027founders001",
+      "title": "Founders outreach",
+      "mimeType": "application/vnd.google-apps.spreadsheet",
+      "path": "drive/MVC Events 2026-27/Scarlet Pitch 2027/Founders outreach.csv",
+      "owner": "leo.tremblay@mail.mcgill.ca",
+      "modifiedTime": "2027-01-30T22:41:00Z"
+    },
+    {
+      "id": "1scarletpitch2027priyasca002",
+      "title": "Priya - scarlet contacts",
+      "mimeType": "application/vnd.google-apps.spreadsheet",
+      "path": "drive/MVC Events 2026-27/Scarlet Pitch 2027/Priya - scarlet contacts.csv",
+      "owner": "priya.nair@mail.mcgill.ca",
+      "modifiedTime": "2027-02-02T18:05:00Z"
+    },
+    {
+      "id": "1scarletpitch2027scarletp003",
+      "title": "Scarlet Pitch 2027 - Event Logistics",
+      "mimeType": "application/vnd.google-apps.document",
+      "path": "drive/MVC Events 2026-27/Scarlet Pitch 2027/Scarlet Pitch 2027 - Event Logistics.md",
+      "owner": "maya.chen@mail.mcgill.ca",
+      "modifiedTime": "2027-02-01T16:02:00Z"
+    },
+    {
+      "id": "1winterfoundersmixerlumag004",
+      "title": "Luma guest export",
+      "mimeType": "application/vnd.google-apps.spreadsheet",
+      "path": "drive/MVC Events 2026-27/Winter Founders Mixer/Luma guest export.csv",
+      "owner": "maya.chen@mail.mcgill.ca",
+      "modifiedTime": "2027-02-05T09:30:00Z"
+    },
+    {
+      "id": "1womeninvcnightvenueoptio005",
+      "title": "venue options",
+      "mimeType": "application/vnd.google-apps.spreadsheet",
+      "path": "drive/MVC Events 2026-27/Women in VC Night/venue options.csv",
+      "owner": "priya.nair@mail.mcgill.ca",
+      "modifiedTime": "2027-02-08T23:10:00Z"
+    },
+    {
+      "id": "1templatesjudgesoutreacht006",
+      "title": "Judges outreach template",
+      "mimeType": "application/vnd.google-apps.document",
+      "path": "drive/MVC Events 2026-27/Templates/Judges outreach template.md",
+      "owner": "iris.delorme@mail.mcgill.ca",
+      "modifiedTime": "2026-12-02T20:00:00Z"
+    },
+    {
+      "id": "1templatesthankyouemailte007",
+      "title": "Thank-you email template",
+      "mimeType": "application/vnd.google-apps.document",
+      "path": "drive/MVC Events 2026-27/Templates/Thank-you email template.md",
+      "owner": "iris.delorme@mail.mcgill.ca",
+      "modifiedTime": "2026-12-02T20:05:00Z"
+    },
+    {
+      "id": "1templatesfollowupnudgete008",
+      "title": "Follow-up nudge template",
+      "mimeType": "application/vnd.google-apps.document",
+      "path": "drive/MVC Events 2026-27/Templates/Follow-up nudge template.md",
+      "owner": "iris.delorme@mail.mcgill.ca",
+      "modifiedTime": "2026-12-02T20:07:00Z"
+    }
+  ]
+}

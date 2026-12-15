@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000006866a",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000f94b3c",
+      "threadId": "18d3a0000006866a",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Elena, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), an",
+      "internalDate": "1799595600000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "ebelanger@yondertravel.io"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 10 Jan 2027 10:40:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0156.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Elena,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Yonder Travel to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000fae455",
+      "threadId": "18d3a0000006866a",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Absolutely, we'll be there on the 11th. Thanks for the invite! Elena Bélanger CEO, Yonder Travel",
+      "internalDate": "1799728800000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Elena Bélanger <ebelanger@yondertravel.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 11 Jan 2027 23:40:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0157.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Absolutely, we'll be there on the 11th. Thanks for the invite!\n\nElena Bélanger\nCEO, Yonder Travel"
+        }
+      }
+    }
+  ]
+}

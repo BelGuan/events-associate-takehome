@@ -1,0 +1,80 @@
+{
+  "id": "18d3a000000b3cd3",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d40000008b077f",
+      "threadId": "18d3a000000b3cd3",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Victor, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), a",
+      "internalDate": "1799696640000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "vleclerc@tidewell.io"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 11 Jan 2027 14:44:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0087.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Victor,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Tidewell to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d40000008ca098",
+      "threadId": "18d3a000000b3cd3",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "We're in! Thanks so much for the opportunity, the team is excited. Victor Leclerc CEO & Co-founder, Tidewell",
+      "internalDate": "1800063840000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Victor Leclerc <vleclerc@tidewell.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 15 Jan 2027 20:44:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0088.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "We're in! Thanks so much for the opportunity, the team is excited.\n\nVictor Leclerc\nCEO & Co-founder, Tidewell"
+        }
+      }
+    }
+  ]
+}

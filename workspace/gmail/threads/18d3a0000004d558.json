@@ -1,0 +1,117 @@
+{
+  "id": "18d3a0000004d558",
+  "historyId": "9003",
+  "messages": [
+    {
+      "id": "18d400000054b22d",
+      "threadId": "18d3a0000004d558",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Frédéric, I'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're ho",
+      "internalDate": "1800139260000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maya Chen <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "flachance@pinecrestfund.vc"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 16 Jan 2027 17:41:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0053.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Frédéric,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000564b46",
+      "threadId": "18d3a0000004d558",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Thank you for your email. I am out of the office until January 22 with limited access to email. For urgent matters, plea",
+      "internalDate": "1800139320000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Frédéric Lachance <flachance@pinecrestfund.vc>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Automatic reply: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 16 Jan 2027 17:42:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0054.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Thank you for your email. I am out of the office until January 22 with limited access to email. For urgent matters, please contact office@pinecrestfund.vc."
+        }
+      }
+    },
+    {
+      "id": "18d400000057e45f",
+      "threadId": "18d3a0000004d558",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Maya, no problem at all, I'm in. Frédéric Lachance Principal, Pinecrest Fund Sent from my iPhone",
+      "internalDate": "1801780860000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Frédéric Lachance <flachance@pinecrestfund.vc>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 04 Feb 2027 17:41:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0055.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Maya, no problem at all, I'm in.\n\nFrédéric Lachance\nPrincipal, Pinecrest Fund\n\nSent from my iPhone"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "18d3a000000a8339",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d40000007e3eb7",
+      "threadId": "18d3a000000a8339",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Camille, I'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're ho",
+      "internalDate": "1799519340000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Priya Nair <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "camille@basalt.com"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 09 Jan 2027 13:29:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0079.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Camille,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d40000007fd7d0",
+      "threadId": "18d3a000000a8339",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Wouldn't miss it. Send over the details when you have them. Camille Nguyen Associate, Basalt Partners Sent from my iPhon",
+      "internalDate": "1799587740000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Camille Nguyen <camille@basalt.com>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 10 Jan 2027 08:29:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0080.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Wouldn't miss it. Send over the details when you have them.\n\nCamille Nguyen\nAssociate, Basalt Partners\n\nSent from my iPhone"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000006677b",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d40000000ffafa",
+      "threadId": "18d3a0000006677b",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Hugo, I'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hostin",
+      "internalDate": "1800281100000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maya Chen <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "hugo@basalt.com"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 18 Jan 2027 09:05:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0010.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Hugo,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000119413",
+      "threadId": "18d3a0000006677b",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "** Address not found ** Your message wasn't delivered to hugo@basalt.com because the address couldn't be found, or is un",
+      "internalDate": "1800281160000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Mail Delivery Subsystem <mailer-daemon@googlemail.com>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Delivery Status Notification (Failure)"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 18 Jan 2027 09:06:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0011.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "** Address not found **\n\nYour message wasn't delivered to hugo@basalt.com because the address couldn't be found, or is unable to receive mail.\n\nThe response from the remote server was:\n550 5.1.1 The email account that you tried to reach does not exist."
+        }
+      }
+    }
+  ]
+}

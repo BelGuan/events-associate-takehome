@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000004788b",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000ae2fa5",
+      "threadId": "18d3a0000004788b",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Nicolas, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), ",
+      "internalDate": "1799336160000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "nicolas.abboud@cobaltcare.ai"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 07 Jan 2027 10:36:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0109.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Nicolas,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Cobalt Care to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000afc8be",
+      "threadId": "18d3a0000004788b",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Thanks for the invitation! We're heads-down on our raise right now so we'll sit this one out. Nicolas Abboud Co-founder,",
+      "internalDate": "1799361360000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Nicolas Abboud <nicolas.abboud@cobaltcare.ai>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "RE: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 07 Jan 2027 17:36:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0110.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Thanks for the invitation! We're heads-down on our raise right now so we'll sit this one out.\n\nNicolas Abboud\nCo-founder, Cobalt Care"
+        }
+      }
+    }
+  ]
+}

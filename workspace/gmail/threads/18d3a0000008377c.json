@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000008377c",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000664640",
+      "threadId": "18d3a0000008377c",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Jérôme, I'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hos",
+      "internalDate": "1799853840000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Priya Nair <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "jerome@verdun.vc"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Wed, 13 Jan 2027 10:24:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0064.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Jérôme,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d400000067df59",
+      "threadId": "18d3a0000008377c",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Count me in! Quick question: is there parking near the venue? Jérôme Boucher Venture Partner, Verdun Ventures",
+      "internalDate": "1800087840000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Jérôme Boucher <jerome@verdun.vc>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 16 Jan 2027 03:24:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0065.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Count me in! Quick question: is there parking near the venue?\n\nJérôme Boucher\nVenture Partner, Verdun Ventures"
+        }
+      }
+    }
+  ]
+}

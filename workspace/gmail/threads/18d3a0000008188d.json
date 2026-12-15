@@ -1,0 +1,43 @@
+{
+  "id": "18d3a0000008188d",
+  "historyId": "9001",
+  "messages": [
+    {
+      "id": "18d40000010faa9a",
+      "threadId": "18d3a0000008188d",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi McGill Ventures team, Your booking is confirmed for Thursday, February 11, 4:00-9:00pm (Salle Atrium, capacity 80). P",
+      "internalDate": "1801152240000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Bookings | BDC Espace <bookings@bdc-espace.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Booking confirmed: Scarlet Pitch, Feb 11"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 28 Jan 2027 11:04:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0170.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi McGill Ventures team,\n\nYour booking is confirmed for Thursday, February 11, 4:00-9:00pm (Salle Atrium, capacity 80). Please send the final headcount by February 9.\n\nBDC Espace"
+        }
+      }
+    }
+  ]
+}

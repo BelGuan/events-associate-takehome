@@ -1,0 +1,43 @@
+{
+  "id": "18d3a0000002e668",
+  "historyId": "9001",
+  "messages": [
+    {
+      "id": "18d400000107ad1d",
+      "threadId": "18d3a0000002e668",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Hana, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and",
+      "internalDate": "1800208200000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "hana.silva@cinder.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 17 Jan 2027 12:50:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0165.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Hana,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Cinder to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    }
+  ]
+}

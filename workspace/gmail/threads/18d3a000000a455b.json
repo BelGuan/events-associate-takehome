@@ -1,0 +1,43 @@
+{
+  "id": "18d3a000000a455b",
+  "historyId": "9001",
+  "messages": [
+    {
+      "id": "18d4000000fc7d6e",
+      "threadId": "18d3a000000a455b",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Léo, Unfortunately we have to pull out. Our lead engineer just left and we can't have a demo ready in time. Elena Bél",
+      "internalDate": "1800891600000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Elena Bélanger <ebelanger@yondertravel.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Scarlet Pitch: change of plans"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 25 Jan 2027 10:40:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0158.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Léo,\n\nUnfortunately we have to pull out. Our lead engineer just left and we can't have a demo ready in time.\n\nElena Bélanger\nCEO, Yonder Travel"
+        }
+      }
+    }
+  ]
+}

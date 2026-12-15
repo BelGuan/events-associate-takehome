@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000004b669",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d40000010148b9",
+      "threadId": "18d3a0000004b669",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Sofia, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), an",
+      "internalDate": "1799961360000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "sofia.lambert@atelierops.io"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 14 Jan 2027 16:16:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0161.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Sofia,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Atelier Ops to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d400000102e1d2",
+      "threadId": "18d3a0000004b669",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "We'd love to, but our CEO is in San Francisco that week. Maybe next semester? Sofia Lambert CEO & Co-founder, Atelier Op",
+      "internalDate": "1800098160000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Sofia Lambert <sofia.lambert@atelierops.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 16 Jan 2027 06:16:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0162.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "We'd love to, but our CEO is in San Francisco that week. Maybe next semester?\n\nSofia Lambert\nCEO & Co-founder, Atelier Ops"
+        }
+      }
+    }
+  ]
+}

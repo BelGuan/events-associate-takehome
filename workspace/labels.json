@@ -1,43 +1,31 @@
 [
   {
-    "name": "Camille Laflamme",
-    "org": "Dovetail",
-    "role": "startup",
-    "status": "confirmed"
-  },
-  {
-    "name": "Catherine Pelletier",
-    "org": "Tandem Rx",
-    "role": "startup",
-    "status": "confirmed"
-  },
-  {
-    "name": "Sarah Paquette",
-    "org": "Boreal Ventures",
+    "name": "Ravi Gauthier",
+    "org": "Fieldstone VC",
     "role": "judge",
     "status": "confirmed"
   },
   {
-    "name": "Wei Silva",
-    "org": "Clearpath Robotics Lab",
+    "name": "Rémi Gauthier",
+    "org": "Gradient Grove",
     "role": "startup",
     "status": "confirmed"
   },
   {
-    "name": "Fatima Menon",
-    "org": "Glacier Capital",
-    "role": "judge",
-    "status": "declined"
-  },
-  {
-    "name": "Marie-Ève Fournier",
-    "org": "Arbor Analytics",
+    "name": "Maximilien Silva",
+    "org": "Inkwell",
     "role": "startup",
-    "status": "declined"
+    "status": "confirmed"
   },
   {
-    "name": "Ivy St-Pierre",
-    "org": "Lantern Legal",
+    "name": "Simon Lachance",
+    "org": "Plinth",
+    "role": "startup",
+    "status": "confirmed"
+  },
+  {
+    "name": "Catherine Martel",
+    "org": "Larkspur AI",
     "role": "startup",
     "status": "declined"
   },
@@ -48,22 +36,28 @@
     "status": "declined"
   },
   {
-    "name": "Oscar Dubois",
-    "org": "Verdun Ventures",
+    "name": "Nicolas Abboud",
+    "org": "Cobalt Care",
+    "role": "startup",
+    "status": "declined"
+  },
+  {
+    "name": "Elena Bélanger",
+    "org": "Yonder Travel",
+    "role": "startup",
+    "status": "declined"
+  },
+  {
+    "name": "Hana Silva",
+    "org": "Cinder",
+    "role": "startup",
+    "status": "no_reply"
+  },
+  {
+    "name": "Fatima Ouellet",
+    "org": "Ironbark VC",
     "role": "judge",
     "status": "no_reply"
-  },
-  {
-    "name": "Zoé Moreau",
-    "org": "Ferrous",
-    "role": "startup",
-    "status": "no_reply"
-  },
-  {
-    "name": "Sarah Ahmed",
-    "org": "Riverbend Foods",
-    "role": "startup",
-    "status": "not_contacted"
   },
   {
     "name": "Étienne Lachance",
@@ -72,26 +66,32 @@
     "status": "not_contacted"
   },
   {
-    "name": "Leila Desjardins",
-    "org": "Zephyr Air",
+    "name": "Frédéric Okafor",
+    "org": "Sproutly",
+    "role": "startup",
+    "status": "not_contacted"
+  },
+  {
+    "name": "Elena Sato",
+    "org": "Outremont Capital",
+    "role": "judge",
+    "status": "tentative"
+  },
+  {
+    "name": "Sofia Dubois",
+    "org": "Terrapin",
     "role": "startup",
     "status": "tentative"
   },
   {
-    "name": "Hana Schmidt",
-    "org": "Maisonneuve Partners",
-    "role": "judge",
-    "status": "tentative"
-  },
-  {
-    "name": "Hugo Côté",
-    "org": "Basalt Partners",
-    "role": "judge",
+    "name": "Frédéric Paquette",
+    "org": "Umbra Energy",
+    "role": "startup",
     "status": "unreachable"
   },
   {
-    "name": "Frédéric Paquette",
-    "org": "Umbra Energy",
+    "name": "Kenji Moreau",
+    "org": "Pebble Pay",
     "role": "startup",
     "status": "unreachable"
   }

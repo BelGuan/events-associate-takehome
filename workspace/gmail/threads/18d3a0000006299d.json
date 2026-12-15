@@ -1,0 +1,43 @@
+{
+  "id": "18d3a0000006299d",
+  "historyId": "9001",
+  "messages": [
+    {
+      "id": "18d40000000b2faf",
+      "threadId": "18d3a0000006299d",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Bad news, I have to cancel. A family thing came up. Really sorry! Laura Mensah Investment Analyst, Pinecrest Fund",
+      "internalDate": "1801933920000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Laura Mensah <laura@pinecrestfund.vc>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Scarlet Pitch: change of plans"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 06 Feb 2027 12:12:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0007.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Bad news, I have to cancel. A family thing came up. Really sorry!\n\nLaura Mensah\nInvestment Analyst, Pinecrest Fund"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000015445",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d40000004e4dc9",
+      "threadId": "18d3a00000015445",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Elena, I'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're host",
+      "internalDate": "1800292860000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Priya Nair <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "elena@outremont.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 18 Jan 2027 12:21:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0049.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Elena,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d40000004fe6e2",
+      "threadId": "18d3a00000015445",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Before I commit, what time would judges need to arrive, and is there a scoring rubric? Elena Sato Senior Associate, Outr",
+      "internalDate": "1800400860000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Elena Sato <elena@outremont.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 19 Jan 2027 18:21:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0050.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Before I commit, what time would judges need to arrive, and is there a scoring rubric?\n\nElena Sato\nSenior Associate, Outremont Capital\n\nSent from my iPhone"
+        }
+      }
+    }
+  ]
+}

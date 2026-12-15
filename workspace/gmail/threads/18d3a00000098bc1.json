@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000098bc1",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d40000001e5cdb",
+      "threadId": "18d3a00000098bc1",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Daniel, I'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're host",
+      "internalDate": "1799262540000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maya Chen <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "daniel.fournier@copperleaf.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Wed, 06 Jan 2027 14:09:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0019.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Daniel,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d40000001ff5f4",
+      "threadId": "18d3a00000098bc1",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "I'd love to, but I have a conflict on the 11th. Good luck with the event! Daniel Fournier Associate, Copperleaf Ventures",
+      "internalDate": "1799528940000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Daniel Fournier <daniel.fournier@copperleaf.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 09 Jan 2027 16:09:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0020.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "I'd love to, but I have a conflict on the 11th. Good luck with the event!\n\nDaniel Fournier\nAssociate, Copperleaf Ventures"
+        }
+      }
+    }
+  ]
+}

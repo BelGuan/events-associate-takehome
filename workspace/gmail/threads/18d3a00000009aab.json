@@ -1,0 +1,43 @@
+{
+  "id": "18d3a00000009aab",
+  "historyId": "9001",
+  "messages": [
+    {
+      "id": "18d4000000ee1b8d",
+      "threadId": "18d3a00000009aab",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Benjamin, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm),",
+      "internalDate": "1800139080000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "benjamin@sablesecurity.com"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 16 Jan 2027 17:38:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0149.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Benjamin,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Sable Security to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    }
+  ]
+}

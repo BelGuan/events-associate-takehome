@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000017334",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000d7bc2f",
+      "threadId": "18d3a00000017334",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Wei, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and ",
+      "internalDate": "1799787000000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "wei@clearpathroboticslab.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 12 Jan 2027 15:50:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0135.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Wei,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Clearpath Robotics Lab to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000d95548",
+      "threadId": "18d3a00000017334",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "We're in. Can we bring a second cofounder on stage for the Q&A? Wei Silva Co-founder, Clearpath Robotics Lab",
+      "internalDate": "1800017400000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Wei Silva <wei@clearpathroboticslab.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "RE: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 15 Jan 2027 07:50:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0136.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "We're in. Can we bring a second cofounder on stage for the Q&A?\n\nWei Silva\nCo-founder, Clearpath Robotics Lab"
+        }
+      }
+    }
+  ]
+}

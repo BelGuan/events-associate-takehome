@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000008f116",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000b95f54",
+      "threadId": "18d3a0000008f116",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Catherine, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm)",
+      "internalDate": "1800108900000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "catherine.pelletier@tandemrx.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 16 Jan 2027 09:15:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0116.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Catherine,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Tandem Rx to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000baf86d",
+      "threadId": "18d3a0000008f116",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Léo, Yes, Tandem Rx would love to pitch. We'll have the deck ready by the deadline. Catherine Pelletier CEO, Tandem R",
+      "internalDate": "1800548100000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Catherine Pelletier <catherine.pelletier@tandemrx.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "RE: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 21 Jan 2027 11:15:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0117.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Léo,\n\nYes, Tandem Rx would love to pitch. We'll have the deck ready by the deadline.\n\nCatherine Pelletier\nCEO, Tandem Rx"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000006488c",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000132d2c",
+      "threadId": "18d3a0000006488c",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Hana, I'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hostin",
+      "internalDate": "1800378540000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maya Chen <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "hana@copperleaf.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 19 Jan 2027 12:09:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0012.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Hana,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d400000014c645",
+      "threadId": "18d3a0000006488c",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Bonjour Maya, Avec plaisir! Je serai présent le 11 février. Merci pour l'invitation, Hana Cloutier Venture Partner, Copp",
+      "internalDate": "1800770940000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Hana Cloutier <hana@copperleaf.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "RE: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 24 Jan 2027 01:09:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0013.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Bonjour Maya,\n\nAvec plaisir! Je serai présent le 11 février.\n\nMerci pour l'invitation,\nHana Cloutier\nVenture Partner, Copperleaf Ventures"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000008566b",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000431e1a",
+      "threadId": "18d3a0000008566b",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Elena, I'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're host",
+      "internalDate": "1800209340000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Priya Nair <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "elena.boucher14@gmail.com"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 17 Jan 2027 13:09:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0042.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Elena,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d400000044b733",
+      "threadId": "18d3a0000008566b",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Priya, Thanks for thinking of me. Happy to judge, count me in! Elena Boucher Venture Partner, Saint-Laurent Partners",
+      "internalDate": "1800227340000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Elena Boucher <elena.boucher14@gmail.com>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 17 Jan 2027 18:09:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0043.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Priya,\n\nThanks for thinking of me. Happy to judge, count me in!\n\nElena Boucher\nVenture Partner, Saint-Laurent Partners"
+        }
+      }
+    }
+  ]
+}

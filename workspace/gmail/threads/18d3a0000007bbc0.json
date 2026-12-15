@@ -1,0 +1,43 @@
+{
+  "id": "18d3a0000007bbc0",
+  "historyId": "9001",
+  "messages": [
+    {
+      "id": "18d400000112dccc",
+      "threadId": "18d3a0000007bbc0",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi there! Saw you have an event coming up. We'd love to sponsor snacks for Scarlet Pitch, just reply with your expected ",
+      "internalDate": "1800389520000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Northern Snacks Co <partnerships@northernsnacks.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Snacks for your event?"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 19 Jan 2027 15:12:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0172.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi there! Saw you have an event coming up. We'd love to sponsor snacks for Scarlet Pitch, just reply with your expected headcount. Cheers, Dana"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "18d3a000000a077d",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000a4990f",
+      "threadId": "18d3a000000a077d",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Julia, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), an",
+      "internalDate": "1799418780000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "jkaur@halyard.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 08 Jan 2027 09:33:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0103.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Julia,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Halyard to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000a63228",
+      "threadId": "18d3a000000a077d",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Count us in. No need to convince us twice. Julia Kaur Founder, Halyard",
+      "internalDate": "1799728380000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Julia Kaur <jkaur@halyard.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 11 Jan 2027 23:33:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0104.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Count us in. No need to convince us twice.\n\nJulia Kaur\nFounder, Halyard"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000032446",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000c6281c",
+      "threadId": "18d3a00000032446",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Victor, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), a",
+      "internalDate": "1799172240000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "vbelanger@wavecrest.com"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 05 Jan 2027 13:04:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0124.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Victor,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Wavecrest to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000c7c135",
+      "threadId": "18d3a00000032446",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Just bumping this up in case it got buried! Léo Tremblay",
+      "internalDate": "1800295440000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "vbelanger@wavecrest.com"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 18 Jan 2027 13:04:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0125.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Just bumping this up in case it got buried!\n\nLéo Tremblay"
+        }
+      }
+    }
+  ]
+}

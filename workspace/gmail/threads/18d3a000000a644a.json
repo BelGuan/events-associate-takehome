@@ -1,0 +1,80 @@
+{
+  "id": "18d3a000000a644a",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000697872",
+      "threadId": "18d3a000000a644a",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Oscar, I'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosti",
+      "internalDate": "1799880600000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maya Chen <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "oscar.dubois@verdun.vc"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Wed, 13 Jan 2027 17:50:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0066.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Oscar,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d40000006b118b",
+      "threadId": "18d3a000000a644a",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Thank you for your email. I am out of the office until January 20 with limited access to email. For urgent matters, plea",
+      "internalDate": "1799880720000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Oscar Dubois <oscar.dubois@verdun.vc>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Automatic reply: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Wed, 13 Jan 2027 17:52:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0067.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Thank you for your email. I am out of the office until January 20 with limited access to email. For urgent matters, please contact office@verdun.vc."
+        }
+      }
+    }
+  ]
+}

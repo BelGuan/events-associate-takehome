@@ -1,0 +1,33 @@
+[
+  {
+    "type": "message",
+    "user": "U0ASCLEO1",
+    "text": "does anyone have the final judge list? BDC wants a headcount for the judges' dinner",
+    "ts": "1802189700.000000",
+    "thread_ts": "1802189700.000000",
+    "reply_count": 1
+  },
+  {
+    "type": "message",
+    "user": "U0ASCPRIY",
+    "text": "it's in the logistics doc i think? not sure it's updated tho",
+    "ts": "1802191200.000000",
+    "thread_ts": "1802189700.000000"
+  },
+  {
+    "type": "message",
+    "user": "U0ASCMAYA",
+    "text": "<!channel> everyone bring pens and britas thursday!!",
+    "ts": "1802221500.000000",
+    "reactions": [
+      {
+        "name": "pen",
+        "count": 2,
+        "users": [
+          "U0ASCLEO1",
+          "U0ASCPRIY"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000003a002",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000e152c5",
+      "threadId": "18d3a0000003a002",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Kevin, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), an",
+      "internalDate": "1800307380000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "kevin.cote@kinetiq.io"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 18 Jan 2027 16:23:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0141.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Kevin,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Kinetiq to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000e2ebde",
+      "threadId": "18d3a0000003a002",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Count us in. No need to convince us twice. Kevin Côté CEO, Kinetiq Sent from my iPhone",
+      "internalDate": "1800415380000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Kevin Côté <kevin.cote@kinetiq.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 19 Jan 2027 22:23:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0142.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Count us in. No need to convince us twice.\n\nKevin Côté\nCEO, Kinetiq\n\nSent from my iPhone"
+        }
+      }
+    }
+  ]
+}

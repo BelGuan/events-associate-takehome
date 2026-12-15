@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000022cce",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000e484f7",
+      "threadId": "18d3a00000022cce",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Ivy, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and ",
+      "internalDate": "1799767620000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "ivy.stpierre@lanternlegal.ai"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 12 Jan 2027 10:27:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0143.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Ivy,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Lantern Legal to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000e61e10",
+      "threadId": "18d3a00000022cce",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Léo, appreciate you thinking of Lantern Legal. We're going to pass on this one. Ivy St-Pierre CEO & Co-founder, Lante",
+      "internalDate": "1800008820000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Ivy St-Pierre <ivy.stpierre@lanternlegal.ai>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 15 Jan 2027 05:27:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0144.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Léo, appreciate you thinking of Lantern Legal. We're going to pass on this one.\n\nIvy St-Pierre\nCEO & Co-founder, Lantern Legal"
+        }
+      }
+    }
+  ]
+}

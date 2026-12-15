@@ -1,0 +1,43 @@
+{
+  "id": "18d3a0000008b338",
+  "historyId": "9001",
+  "messages": [
+    {
+      "id": "18d4000000863c34",
+      "threadId": "18d3a0000008b338",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Priya, replying from my personal email since my work inbox is a mess this month. Yes, I'm in for the 11th! Catherine",
+      "internalDate": "1800739620000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Catherine Desjardins <catherine.desjardins16@gmail.com>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Scarlet Pitch"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 23 Jan 2027 16:27:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0084.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Priya, replying from my personal email since my work inbox is a mess this month. Yes, I'm in for the 11th!\n\nCatherine"
+        }
+      }
+    }
+  ]
+}

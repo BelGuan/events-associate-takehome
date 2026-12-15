@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000007bbc",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000eae95b",
+      "threadId": "18d3a00000007bbc",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Nicolas, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), ",
+      "internalDate": "1799269080000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "nicolas@quantagrid.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Wed, 06 Jan 2027 15:58:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0147.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Nicolas,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Quanta Grid to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000ec8274",
+      "threadId": "18d3a00000007bbc",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Léo, Nicolas forwarded me your note since they're travelling. Quanta Grid is in! I'll be the one pitching. Hana Desja",
+      "internalDate": "1799567880000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Hana Desjardins <hana@quantagrid.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 10 Jan 2027 02:58:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0148.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Léo, Nicolas forwarded me your note since they're travelling. Quanta Grid is in! I'll be the one pitching.\n\nHana Desjardins\nCTO, Quanta Grid"
+        }
+      }
+    }
+  ]
+}

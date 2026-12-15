@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000096cd2",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000001047aeb",
+      "threadId": "18d3a00000096cd2",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Laura, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), an",
+      "internalDate": "1800034980000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "lcohen@bramble.com"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 15 Jan 2027 12:43:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0163.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Laura,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Bramble to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000001061404",
+      "threadId": "18d3a00000096cd2",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Je pense qu'on pourra y être, je vous confirme la semaine prochaine. Laura Cohen Co-founder, Bramble Sent from my iPhone",
+      "internalDate": "1800229380000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Laura Cohen <lcohen@bramble.com>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 17 Jan 2027 18:43:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0164.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Je pense qu'on pourra y être, je vous confirme la semaine prochaine.\n\nLaura Cohen\nCo-founder, Bramble\n\nSent from my iPhone"
+        }
+      }
+    }
+  ]
+}

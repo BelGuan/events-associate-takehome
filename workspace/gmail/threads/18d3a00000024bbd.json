@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000024bbd",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000aafd73",
+      "threadId": "18d3a00000024bbd",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Hugo, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and",
+      "internalDate": "1800381600000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "hbianchi@versolabs.io"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 19 Jan 2027 13:00:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0107.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Hugo,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Verso Labs to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000ac968c",
+      "threadId": "18d3a00000024bbd",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Count us in. No need to convince us twice. Hugo Bianchi Founder, Verso Labs",
+      "internalDate": "1800705600000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Hugo Bianchi <hbianchi@versolabs.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 23 Jan 2027 07:00:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0108.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Count us in. No need to convince us twice.\n\nHugo Bianchi\nFounder, Verso Labs"
+        }
+      }
+    }
+  ]
+}

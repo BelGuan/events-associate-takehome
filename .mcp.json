@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mvc": {
+      "command": "uv",
+      "args": ["run", "--quiet", "--script", "${CLAUDE_PLUGIN_ROOT}/mcp/server.py"],
+      "env": { "MVC_WORKSPACE": "${CLAUDE_PLUGIN_ROOT}/workspace" }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000072115",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d40000010c7868",
+      "threadId": "18d3a00000072115",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Maude, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), an",
+      "internalDate": "1799445900000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "maude@emberhealth.io"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 08 Jan 2027 17:05:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0168.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Maude,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Ember Health to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d40000010e1181",
+      "threadId": "18d3a00000072115",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Je pense qu'on pourra y être, je vous confirme la semaine prochaine. Maude Gauthier CEO, Ember Health",
+      "internalDate": "1799805900000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maude Gauthier <maude@emberhealth.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 12 Jan 2027 21:05:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0169.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Je pense qu'on pourra y être, je vous confirme la semaine prochaine.\n\nMaude Gauthier\nCEO, Ember Health"
+        }
+      }
+    }
+  ]
+}

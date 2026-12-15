@@ -1,0 +1,43 @@
+{
+  "id": "18d3a0000005ccd0",
+  "historyId": "9001",
+  "messages": [
+    {
+      "id": "18d400000084a31b",
+      "threadId": "18d3a0000005ccd0",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Catherine, I'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're ",
+      "internalDate": "1800368820000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Priya Nair <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "catherine.desjardins@lumenfund.vc"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 19 Jan 2027 09:27:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0083.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Catherine,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        }
+      }
+    }
+  ]
+}

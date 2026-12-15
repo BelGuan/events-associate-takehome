@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000011667",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000597d78",
+      "threadId": "18d3a00000011667",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Noémie, I'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hos",
+      "internalDate": "1800108900000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Priya Nair <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "noemie@quarry.vc"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 16 Jan 2027 09:15:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0056.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Noémie,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d40000005b1691",
+      "threadId": "18d3a00000011667",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Priya, no problem at all, I'm in. Noémie Mensah General Partner, Quarry Capital",
+      "internalDate": "1800317700000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Noémie Mensah <noemie@quarry.vc>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "RE: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 18 Jan 2027 19:15:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0057.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Priya, no problem at all, I'm in.\n\nNoémie Mensah\nGeneral Partner, Quarry Capital"
+        }
+      }
+    }
+  ]
+}

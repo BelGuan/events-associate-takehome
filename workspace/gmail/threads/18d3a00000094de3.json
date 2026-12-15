@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000094de3",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d400000063140e",
+      "threadId": "18d3a00000094de3",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Hugo, I'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hostin",
+      "internalDate": "1800216900000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maya Chen <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "hlambert@quarry.vc"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 17 Jan 2027 15:15:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0062.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Hugo,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d400000064ad27",
+      "threadId": "18d3a00000094de3",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Thank you for your email. I am out of the office until February 16 with limited access to email. For urgent matters, ple",
+      "internalDate": "1800217020000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Hugo Lambert <hlambert@quarry.vc>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Automatic reply: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 17 Jan 2027 15:17:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0063.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Thank you for your email. I am out of the office until February 16 with limited access to email. For urgent matters, please contact office@quarry.vc."
+        }
+      }
+    }
+  ]
+}

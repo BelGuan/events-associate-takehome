@@ -1,0 +1,80 @@
+{
+  "id": "18d3a000000ac117",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d400000027f371",
+      "threadId": "18d3a000000ac117",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Hugo, I'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosti",
+      "internalDate": "1799168640000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Priya Nair <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "hugo.singh@northlake.vc"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 05 Jan 2027 12:04:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0025.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Hugo,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000298c8a",
+      "threadId": "18d3a000000ac117",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Unfortunately that evening doesn't work for me. Sorry, and best of luck! Hugo Singh Investment Analyst, Northlake Capita",
+      "internalDate": "1799647440000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Hugo Singh <hugo.singh@northlake.vc>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "RE: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 11 Jan 2027 01:04:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0026.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Unfortunately that evening doesn't work for me. Sorry, and best of luck!\n\nHugo Singh\nInvestment Analyst, Northlake Capital"
+        }
+      }
+    }
+  ]
+}

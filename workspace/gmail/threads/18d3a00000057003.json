@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000057003",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d40000009b0279",
+      "threadId": "18d3a00000057003",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Mathéo, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), a",
+      "internalDate": "1799362680000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "matheo@kitebase.com"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 07 Jan 2027 17:58:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0097.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Mathéo,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Kitebase to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d40000009c9b92",
+      "threadId": "18d3a00000057003",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Bonjour Léo, Merci beaucoup pour l'invitation. Malheureusement, je ne serai pas disponible le 11. Au plaisir de collabor",
+      "internalDate": "1799521080000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Mathéo Boucher <matheo@kitebase.com>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "RE: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 09 Jan 2027 13:58:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0098.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Bonjour Léo,\n\nMerci beaucoup pour l'invitation. Malheureusement, je ne serai pas disponible le 11. Au plaisir de collaborer une prochaine fois!\n\nMathéo Boucher\nFounder, Kitebase"
+        }
+      }
+    }
+  ]
+}

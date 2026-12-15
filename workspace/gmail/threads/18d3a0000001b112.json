@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000001b112",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000730f08",
+      "threadId": "18d3a0000001b112",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Sarah, I'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosti",
+      "internalDate": "1800039780000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maya Chen <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "sarah.rossi@lachinegrowth.vc"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 15 Jan 2027 14:03:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0072.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Sarah,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d400000074a821",
+      "threadId": "18d3a0000001b112",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Bonjour, merci d'avoir pensé à nous, mais ce ne sera pas possible cette fois-ci. Sarah Rossi Senior Associate, Lachine G",
+      "internalDate": "1800392580000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Sarah Rossi <sarah.rossi@lachinegrowth.vc>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 19 Jan 2027 16:03:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0073.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Bonjour, merci d'avoir pensé à nous, mais ce ne sera pas possible cette fois-ci.\n\nSarah Rossi\nSenior Associate, Lachine Growth"
+        }
+      }
+    }
+  ]
+}

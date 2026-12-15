@@ -1,0 +1,117 @@
+{
+  "id": "18d3a000000ae006",
+  "historyId": "9003",
+  "messages": [
+    {
+      "id": "18d4000000b49409",
+      "threadId": "18d3a000000ae006",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Emma, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and",
+      "internalDate": "1800134760000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "ehaddad@stackwise.io"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 16 Jan 2027 16:26:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0113.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Emma,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Stackwise to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000b7c63b",
+      "threadId": "18d3a000000ae006",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Léo, appreciate you thinking of Stackwise. We're going to pass on this one. Emma Haddad CEO, Stackwise",
+      "internalDate": "1800501960000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Emma Haddad <ehaddad@stackwise.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Wed, 20 Jan 2027 22:26:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0115.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Léo, appreciate you thinking of Stackwise. We're going to pass on this one.\n\nEmma Haddad\nCEO, Stackwise"
+        }
+      }
+    },
+    {
+      "id": "18d4000000b62d22",
+      "threadId": "18d3a000000ae006",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Léo, Update: our plans changed and we can make it after all! Is there still a spot for Stackwise? Emma Haddad CEO, St",
+      "internalDate": "1801689960000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Emma Haddad <ehaddad@stackwise.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Wed, 03 Feb 2027 16:26:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0114.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Léo,\n\nUpdate: our plans changed and we can make it after all! Is there still a spot for Stackwise?\n\nEmma Haddad\nCEO, Stackwise"
+        }
+      }
+    }
+  ]
+}

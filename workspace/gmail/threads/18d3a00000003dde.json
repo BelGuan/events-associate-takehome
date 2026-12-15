@@ -1,0 +1,43 @@
+{
+  "id": "18d3a00000003dde",
+  "historyId": "9001",
+  "messages": [
+    {
+      "id": "18d40000005e48c3",
+      "threadId": "18d3a00000003dde",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Priya, replying from my personal email since my work inbox is a mess this month. Yes, I'm in for the 11th! Maude",
+      "internalDate": "1799916780000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maude Dubois <maude.dubois44@gmail.com>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Scarlet Pitch"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 14 Jan 2027 03:53:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0059.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Priya, replying from my personal email since my work inbox is a mess this month. Yes, I'm in for the 11th!\n\nMaude"
+        }
+      }
+    }
+  ]
+}

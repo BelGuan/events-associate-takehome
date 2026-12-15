@@ -1,0 +1,43 @@
+{
+  "id": "18d3a00000043aad",
+  "historyId": "9001",
+  "messages": [
+    {
+      "id": "18d4000000e95042",
+      "threadId": "18d3a00000043aad",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Victor, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), a",
+      "internalDate": "1799351100000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "victor.desjardins@parcelpal.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 07 Jan 2027 14:45:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0146.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Victor,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Parcel Pal to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    }
+  ]
+}

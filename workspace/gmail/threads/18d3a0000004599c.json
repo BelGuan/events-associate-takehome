@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000004599c",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000b161d7",
+      "threadId": "18d3a0000004599c",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Zoé, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and ",
+      "internalDate": "1799790900000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "zlaflamme@lumio.io"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 12 Jan 2027 16:55:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0111.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Zoé,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Lumio to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000b2faf0",
+      "threadId": "18d3a0000004599c",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Count us in. No need to convince us twice. Zoé Laflamme Founder, Lumio Sent from my iPhone",
+      "internalDate": "1800190500000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Zoé Laflamme <zlaflamme@lumio.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 17 Jan 2027 07:55:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0112.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Count us in. No need to convince us twice.\n\nZoé Laflamme\nFounder, Lumio\n\nSent from my iPhone"
+        }
+      }
+    }
+  ]
+}

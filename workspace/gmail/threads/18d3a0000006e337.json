@@ -1,0 +1,117 @@
+{
+  "id": "18d3a0000006e337",
+  "historyId": "9003",
+  "messages": [
+    {
+      "id": "18d4000000c95a4e",
+      "threadId": "18d3a0000006e337",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Maximilien, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm",
+      "internalDate": "1799170740000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "maximilien.silva@inkwell.ai"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 05 Jan 2027 12:39:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0126.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Maximilien,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Inkwell to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000caf367",
+      "threadId": "18d3a0000006e337",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Thank you for your email. I am out of the office until January 22 with limited access to email. For urgent matters, plea",
+      "internalDate": "1799170800000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maximilien Silva <maximilien.silva@inkwell.ai>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Automatic reply: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 05 Jan 2027 12:40:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0127.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Thank you for your email. I am out of the office until January 22 with limited access to email. For urgent matters, please contact office@inkwell.ai."
+        }
+      }
+    },
+    {
+      "id": "18d4000000cc8c80",
+      "threadId": "18d3a0000006e337",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "We're in! Thanks so much for the opportunity, the team is excited. Maximilien Silva CEO & Co-founder, Inkwell",
+      "internalDate": "1800812340000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maximilien Silva <maximilien.silva@inkwell.ai>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 24 Jan 2027 12:39:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0128.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "We're in! Thanks so much for the opportunity, the team is excited.\n\nMaximilien Silva\nCEO & Co-founder, Inkwell"
+        }
+      }
+    }
+  ]
+}

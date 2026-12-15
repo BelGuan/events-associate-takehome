@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000055114",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000001094636",
+      "threadId": "18d3a00000055114",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Camille, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), ",
+      "internalDate": "1799775120000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "camille@dovetail.ai"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 12 Jan 2027 12:32:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0166.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Camille,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Dovetail to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d40000010adf4f",
+      "threadId": "18d3a00000055114",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Salut! Oui, ça me fait plaisir. À bientôt! Camille Laflamme CEO, Dovetail Sent from my iPhone",
+      "internalDate": "1800066720000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Camille Laflamme <camille@dovetail.ai>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 15 Jan 2027 21:32:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0167.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Salut! Oui, ça me fait plaisir. À bientôt!\n\nCamille Laflamme\nCEO, Dovetail\n\nSent from my iPhone"
+        }
+      }
+    }
+  ]
+}

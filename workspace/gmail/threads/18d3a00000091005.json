@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000091005",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000bfc3b8",
+      "threadId": "18d3a00000091005",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Rémi, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and",
+      "internalDate": "1800303960000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "rgauthier@gradientgrove.io"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 18 Jan 2027 15:26:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0120.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Rémi,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Gradient Grove to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000c15cd1",
+      "threadId": "18d3a00000091005",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Léo, Yes, Gradient Grove would love to pitch. We'll have the deck ready by the deadline. Rémi Gauthier Founder, Gradi",
+      "internalDate": "1800487560000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Rémi Gauthier <rgauthier@gradientgrove.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Wed, 20 Jan 2027 18:26:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0121.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Léo,\n\nYes, Gradient Grove would love to pitch. We'll have the deck ready by the deadline.\n\nRémi Gauthier\nFounder, Gradient Grove"
+        }
+      }
+    }
+  ]
+}

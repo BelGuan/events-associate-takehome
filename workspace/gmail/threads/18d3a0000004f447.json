@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000004f447",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000efb4a6",
+      "threadId": "18d3a0000004f447",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Sofia, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), an",
+      "internalDate": "1800198120000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "sofia.dubois@terrapin.io"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 17 Jan 2027 10:02:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0150.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Sofia,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Terrapin to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000f14dbf",
+      "threadId": "18d3a0000004f447",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Pencil us in for now. I'll get back to you once our travel plans are set. Sofia Dubois CEO & Co-founder, Terrapin Sent f",
+      "internalDate": "1800478920000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Sofia Dubois <sofia.dubois@terrapin.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Wed, 20 Jan 2027 16:02:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0151.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Pencil us in for now. I'll get back to you once our travel plans are set.\n\nSofia Dubois\nCEO & Co-founder, Terrapin\n\nSent from my iPhone"
+        }
+      }
+    }
+  ]
+}

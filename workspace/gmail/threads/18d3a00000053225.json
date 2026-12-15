@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000053225",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d40000003febe8",
+      "threadId": "18d3a00000053225",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Elena, I'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're host",
+      "internalDate": "1800112140000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Priya Nair <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "elena.boucher@saintlaurent.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 16 Jan 2027 10:09:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0040.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Elena,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000418501",
+      "threadId": "18d3a00000053225",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "** Address not found ** Your message wasn't delivered to elena.boucher@saintlaurent.ca because the address couldn't be f",
+      "internalDate": "1800112200000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Mail Delivery Subsystem <mailer-daemon@googlemail.com>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Delivery Status Notification (Failure)"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 16 Jan 2027 10:10:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0041.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "** Address not found **\n\nYour message wasn't delivered to elena.boucher@saintlaurent.ca because the address couldn't be found, or is unable to receive mail.\n\nThe response from the remote server was:\n550 5.1.1 The email account that you tried to reach does not exist."
+        }
+      }
+    }
+  ]
+}

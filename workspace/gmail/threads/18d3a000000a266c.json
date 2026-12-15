@@ -1,0 +1,80 @@
+{
+  "id": "18d3a000000a266c",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000d157cb",
+      "threadId": "18d3a000000a266c",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Maximilien, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm",
+      "internalDate": "1799789100000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "mpatel@rootstock.ai"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 12 Jan 2027 16:25:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0131.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Maximilien,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Rootstock to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000d2f0e4",
+      "threadId": "18d3a000000a266c",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Bonjour Léo, Avec plaisir! Je serai présent le 11 février. Merci pour l'invitation, Maximilien Patel CEO, Rootstock",
+      "internalDate": "1799904300000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maximilien Patel <mpatel@rootstock.ai>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 14 Jan 2027 00:25:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0132.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Bonjour Léo,\n\nAvec plaisir! Je serai présent le 11 février.\n\nMerci pour l'invitation,\nMaximilien Patel\nCEO, Rootstock"
+        }
+      }
+    }
+  ]
+}

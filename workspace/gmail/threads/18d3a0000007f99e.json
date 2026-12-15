@@ -1,0 +1,117 @@
+{
+  "id": "18d3a0000007f99e",
+  "historyId": "9003",
+  "messages": [
+    {
+      "id": "18d400000049827e",
+      "threadId": "18d3a0000007f99e",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Chloé, I'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're host",
+      "internalDate": "1799344500000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Priya Nair <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "chloe@ironbarkvc.com"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 07 Jan 2027 12:55:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0046.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Chloé,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d40000004b1b97",
+      "threadId": "18d3a0000007f99e",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi! Yes, the 11th works for me. Looking forward to it. Chloé Paquette Principal, Ironbark VC",
+      "internalDate": "1799477700000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Chloé Paquette <chloe@ironbarkvc.com>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 09 Jan 2027 01:55:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0047.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi! Yes, the 11th works for me. Looking forward to it.\n\nChloé Paquette\nPrincipal, Ironbark VC"
+        }
+      }
+    },
+    {
+      "id": "18d40000004cb4b0",
+      "threadId": "18d3a0000007f99e",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Priya, Unfortunately we have to pull out. Our lead engineer just left and we can't have a demo ready in time. Chloé P",
+      "internalDate": "1800554100000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Chloé Paquette <chloe@ironbarkvc.com>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 21 Jan 2027 12:55:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0048.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Priya,\n\nUnfortunately we have to pull out. Our lead engineer just left and we can't have a demo ready in time.\n\nChloé Paquette\nPrincipal, Ironbark VC"
+        }
+      }
+    }
+  ]
+}

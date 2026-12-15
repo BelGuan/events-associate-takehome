@@ -1,0 +1,34 @@
+[
+  {
+    "id": "U0DIRIRIS",
+    "name": "iris.delorme",
+    "real_name": "Iris Delorme",
+    "profile": {
+      "title": "Director of Events"
+    }
+  },
+  {
+    "id": "U0ASCMAYA",
+    "name": "maya.chen",
+    "real_name": "Maya Chen",
+    "profile": {
+      "title": "Events Associate"
+    }
+  },
+  {
+    "id": "U0ASCLEO1",
+    "name": "leo.tremblay",
+    "real_name": "Léo Tremblay",
+    "profile": {
+      "title": "Events Associate"
+    }
+  },
+  {
+    "id": "U0ASCPRIY",
+    "name": "priya.nair",
+    "real_name": "Priya Nair",
+    "profile": {
+      "title": "Events Associate"
+    }
+  }
+]

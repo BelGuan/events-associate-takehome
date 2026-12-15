@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000001d001",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d400000004cb4b",
+      "threadId": "18d3a0000001d001",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Gabrielle, I'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're ",
+      "internalDate": "1799790540000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Priya Nair <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "gabrielle@montroyalseed.vc"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 12 Jan 2027 16:49:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0003.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Gabrielle,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000066464",
+      "threadId": "18d3a0000001d001",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Thanks for reaching out. I won't be able to make it, but I'm happy to share the event with my network. Gabrielle Dubois ",
+      "internalDate": "1799844540000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Gabrielle Dubois <gabrielle@montroyalseed.vc>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Wed, 13 Jan 2027 07:49:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0004.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Thanks for reaching out. I won't be able to make it, but I'm happy to share the event with my network.\n\nGabrielle Dubois\nInvestment Analyst, Mont-Royal Seed"
+        }
+      }
+    }
+  ]
+}

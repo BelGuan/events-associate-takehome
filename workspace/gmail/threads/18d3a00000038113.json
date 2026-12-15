@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000038113",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000fe1687",
+      "threadId": "18d3a00000038113",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Leila, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), an",
+      "internalDate": "1799245020000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "ldesjardins@zephyrair.io"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Wed, 06 Jan 2027 09:17:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0159.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Leila,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Zephyr Air to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000ffafa0",
+      "threadId": "18d3a00000038113",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Is there a fee to pitch? And will the pitches be recorded? Want to check with my cofounder first. Leila Desjardins Co-fo",
+      "internalDate": "1799615820000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Leila Desjardins <ldesjardins@zephyrair.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sun, 10 Jan 2027 16:17:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0160.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Is there a fee to pitch? And will the pitches be recorded? Want to check with my cofounder first.\n\nLeila Desjardins\nCo-founder, Zephyr Air\n\nSent from my iPhone"
+        }
+      }
+    }
+  ]
+}

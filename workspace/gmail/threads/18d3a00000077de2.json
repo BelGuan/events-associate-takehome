@@ -1,0 +1,43 @@
+{
+  "id": "18d3a00000077de2",
+  "historyId": "9001",
+  "messages": [
+    {
+      "id": "18d40000011475e5",
+      "threadId": "18d3a00000077de2",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Sarah, Thanks so much for coming to the Winter Founders Mixer last night! Photos are up here: https://drive.google.co",
+      "internalDate": "1801840320000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Maya Chen <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "sarah@boreal.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Thanks for coming to the Winter Founders Mixer!"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 05 Feb 2027 10:12:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0173.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Sarah,\n\nThanks so much for coming to the Winter Founders Mixer last night! Photos are up here: https://drive.google.com/drive/folders/1WinterMixer2027-mvc-photos\n\nHope to see you at Scarlet Pitch.\n\nMaya\nEvents Associate | McGill Ventures"
+        }
+      }
+    }
+  ]
+}

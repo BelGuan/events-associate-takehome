@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000006c448",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d40000008e39b1",
+      "threadId": "18d3a0000006c448",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Catherine, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm)",
+      "internalDate": "1799533620000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "cmartel@larkspurai.io"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 09 Jan 2027 17:27:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0089.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Catherine,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Larkspur AI to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d40000008fd2ca",
+      "threadId": "18d3a0000006c448",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Thanks for the invitation! We're heads-down on our raise right now so we'll sit this one out. Catherine Martel Co-founde",
+      "internalDate": "1799810820000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Catherine Martel <cmartel@larkspurai.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Tue, 12 Jan 2027 22:27:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0090.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Thanks for the invitation! We're heads-down on our raise right now so we'll sit this one out.\n\nCatherine Martel\nCo-founder, Larkspur AI"
+        }
+      }
+    }
+  ]
+}

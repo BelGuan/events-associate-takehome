@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000004977a",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d40000009e34ab",
+      "threadId": "18d3a0000004977a",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Clara, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), an",
+      "internalDate": "1799879400000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "clambert@mapleloop.io"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Wed, 13 Jan 2027 17:30:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0099.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Clara,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Mapleloop to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d40000009fcdc4",
+      "threadId": "18d3a0000004977a",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Hi Léo, Yes, Mapleloop would love to pitch. We'll have the deck ready by the deadline. Clara Lambert Co-founder, Maplelo",
+      "internalDate": "1799911800000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Clara Lambert <clambert@mapleloop.io>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "RE: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 14 Jan 2027 02:30:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0100.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Léo,\n\nYes, Mapleloop would love to pitch. We'll have the deck ready by the deadline.\n\nClara Lambert\nCo-founder, Mapleloop"
+        }
+      }
+    }
+  ]
+}

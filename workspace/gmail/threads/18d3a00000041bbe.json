@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000041bbe",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000a166dd",
+      "threadId": "18d3a00000041bbe",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Jasper, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), a",
+      "internalDate": "1799359800000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "jasper.zhou@nordvikbio.com"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Thu, 07 Jan 2027 17:10:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0101.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Jasper,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Nordvik Bio to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000a2fff6",
+      "threadId": "18d3a00000041bbe",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Count us in. No need to convince us twice. Jasper Zhou CEO, Nordvik Bio",
+      "internalDate": "1799673000000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Jasper Zhou <jasper.zhou@nordvikbio.com>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 11 Jan 2027 08:10:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0102.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Count us in. No need to convince us twice.\n\nJasper Zhou\nCEO, Nordvik Bio"
+        }
+      }
+    }
+  ]
+}

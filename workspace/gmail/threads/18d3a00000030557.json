@@ -1,0 +1,84 @@
+{
+  "id": "18d3a00000030557",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d400000097d047",
+      "threadId": "18d3a00000030557",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Zoé, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and ",
+      "internalDate": "1800037680000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "zmoreau@ferrous.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 15 Jan 2027 13:28:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0095.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Zoé,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Ferrous to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000996960",
+      "threadId": "18d3a00000030557",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Thank you for your email. I am out of the office until February 16 with limited access to email. For urgent matters, ple",
+      "internalDate": "1800037800000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Zoé Moreau <zmoreau@ferrous.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Automatic reply: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 15 Jan 2027 13:30:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0096.2027@mail>"
+          },
+          {
+            "name": "Auto-Submitted",
+            "value": "auto-replied"
+          }
+        ],
+        "body": {
+          "data": "Thank you for your email. I am out of the office until February 16 with limited access to email. For urgent matters, please contact office@ferrous.ca."
+        }
+      }
+    }
+  ]
+}

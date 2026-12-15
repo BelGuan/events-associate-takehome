@@ -1,0 +1,80 @@
+{
+  "id": "18d3a0000003dde0",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000f6190a",
+      "threadId": "18d3a0000003dde0",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Hana, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and",
+      "internalDate": "1800306120000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "hana@wildfloweredu.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 18 Jan 2027 16:02:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0154.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Hana,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Wildflower Edu to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000f7b223",
+      "threadId": "18d3a0000003dde0",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Thank you for your email. I am out of the office until January 20 with limited access to email. For urgent matters, plea",
+      "internalDate": "1800306240000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Hana Zhou <hana@wildfloweredu.ca>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Automatic reply: Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Mon, 18 Jan 2027 16:04:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0155.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Thank you for your email. I am out of the office until January 20 with limited access to email. For urgent matters, please contact office@wildfloweredu.ca."
+        }
+      }
+    }
+  ]
+}

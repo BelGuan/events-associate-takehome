@@ -1,0 +1,27 @@
+[
+  {
+    "type": "message",
+    "user": "U0ASCPRIY",
+    "text": "fyi Laura Mensah cancelled for scarlet, family thing :(",
+    "ts": "1801936920.000000",
+    "reactions": [
+      {
+        "name": "cry",
+        "count": 2,
+        "users": [
+          "U0ASCLEO1",
+          "U0ASCPRIY"
+        ]
+      }
+    ],
+    "thread_ts": "1801936920.000000",
+    "reply_count": 1
+  },
+  {
+    "type": "message",
+    "user": "U0DIRIRIS",
+    "text": "noo ok. can someone update the doc",
+    "ts": "1801937100.000000",
+    "thread_ts": "1801936920.000000"
+  }
+]

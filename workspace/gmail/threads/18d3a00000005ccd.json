@@ -1,0 +1,80 @@
+{
+  "id": "18d3a00000005ccd",
+  "historyId": "9002",
+  "messages": [
+    {
+      "id": "18d4000000019919",
+      "threadId": "18d3a00000005ccd",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Anne-Sophie, I'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we'r",
+      "internalDate": "1799856000000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Priya Nair <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "annesophie.fournier@riviere.vc"
+          },
+          {
+            "name": "Subject",
+            "value": "Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Wed, 13 Jan 2027 11:00:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0001.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Anne-Sophie,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        }
+      }
+    },
+    {
+      "id": "18d4000000033232",
+      "threadId": "18d3a00000005ccd",
+      "labelIds": [
+        "INBOX"
+      ],
+      "snippet": "Bonjour, merci d'avoir pensé à nous, mais ce ne sera pas possible cette fois-ci. Anne-Sophie Fournier Associate, Rivière",
+      "internalDate": "1800144000000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Anne-Sophie Fournier <annesophie.fournier@riviere.vc>"
+          },
+          {
+            "name": "To",
+            "value": "events@mcgillventures.ca"
+          },
+          {
+            "name": "Subject",
+            "value": "Re: Judging Scarlet Pitch on Feb 11?"
+          },
+          {
+            "name": "Date",
+            "value": "Sat, 16 Jan 2027 19:00:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0002.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Bonjour, merci d'avoir pensé à nous, mais ce ne sera pas possible cette fois-ci.\n\nAnne-Sophie Fournier\nAssociate, Rivière Ventures\n\nSent from my iPhone"
+        }
+      }
+    }
+  ]
+}

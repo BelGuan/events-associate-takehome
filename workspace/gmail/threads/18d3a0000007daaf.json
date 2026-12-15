@@ -1,0 +1,43 @@
+{
+  "id": "18d3a0000007daaf",
+  "historyId": "9001",
+  "messages": [
+    {
+      "id": "18d4000000e7b729",
+      "threadId": "18d3a0000007daaf",
+      "labelIds": [
+        "SENT"
+      ],
+      "snippet": "Hi Marc-André, I'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm",
+      "internalDate": "1800052920000",
+      "payload": {
+        "mimeType": "text/plain",
+        "headers": [
+          {
+            "name": "From",
+            "value": "Léo Tremblay <events@mcgillventures.ca>"
+          },
+          {
+            "name": "To",
+            "value": "marcandre@nimbusnotes.com"
+          },
+          {
+            "name": "Subject",
+            "value": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+          },
+          {
+            "name": "Date",
+            "value": "Fri, 15 Jan 2027 17:42:00 -0500"
+          },
+          {
+            "name": "Message-ID",
+            "value": "<m0145.2027@mail>"
+          }
+        ],
+        "body": {
+          "data": "Hi Marc-André,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Nimbus Notes to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      }
+    }
+  ]
+}
