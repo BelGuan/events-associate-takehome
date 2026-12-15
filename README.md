@@ -10,14 +10,19 @@ The director should be able to ask it for things in plain English, close the lap
 
 ## What the director will ask
 
+Plain-English requests, the kind that land in Slack every day.
+For example:
+
 - "Send thank-you emails to everyone from the Winter Founders Mixer, with the photos link."
 - "Who are our judges tomorrow?"
 - "Quillon just pulled out. Update everything."
 - "Find me 3 venues for Women in VC Night."
+- "Set up a visit to Studio Bloom next week with Maya and Priya."
 - "Nudge everyone who hasn't replied about Scarlet Pitch."
 
-Pick at least three.
-Three done well beat five done badly.
+This is a sample, not a checklist.
+Handle at least three kinds of ask, such as answering a question, updating a doc, emailing people, or booking time, and more if you can.
+Pick the ones you think matter most, or bring your own and tell us why.
 
 ## What's in the repo
 
@@ -71,7 +76,6 @@ Wiring in those real connectors is our job later, not part of this take-home.
 - You can show it works with an eval you can rerun, not a screenshot.
 
 Everything else is your call.
-If you think the director should be asking for something else, build that and tell us why.
 
 ## Getting started
 
