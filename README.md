@@ -5,7 +5,7 @@
 The MVC events team loses hours every week to the same chores.
 Emailing VCs and startups, chasing replies, keeping spreadsheets in sync, and answering "wait, who's coming?" an hour before doors open.
 
-Build a Claude Code plugin that turns Claude into a reliable events associate.
+Build a [Claude Code plugin](https://code.claude.com/docs/en/plugins) that turns Claude into a reliable events associate.
 The director should be able to ask it for things in plain English, close the laptop, come back tomorrow, and pick up where they left off.
 
 ## What the director will ask
@@ -21,7 +21,8 @@ For example:
 - "Nudge everyone who hasn't replied about Scarlet Pitch."
 
 This is a sample, not a checklist.
-Handle at least three kinds of ask, such as answering a question, updating a doc, emailing people, or booking time, and more if you can.
+Handle at least two kinds of ask: one question, and one action that needs a human yes, like an email, a doc edit, or a calendar invite.
+More if you can.
 Pick the ones you think matter most, or bring your own and tell us why.
 
 ## What's in the repo
@@ -34,18 +35,18 @@ Add a new file only if you truly need one, and say why in `NOTES.md`.
 | `.claude-plugin/plugin.json` | provided | The plugin manifest. |
 | `.mcp.json` | provided | Starts `mcp/server.py` and points it at `workspace/`. |
 | `hooks/hooks.json` | provided | Runs `hooks/session_start.py` when a session starts. |
-| `mcp/server.py` | **you write** | The tools the agent uses on the workspace. One example tool is included. |
-| `skills/events-associate/SKILL.md` | **you write** | The associate's playbook: how it handles requests and when it asks first. |
-| `hooks/session_start.py` | **you write** | The briefing a new session starts with. Whatever it prints, Claude reads. |
+| `mcp/server.py` | **you add to** | The [MCP](https://modelcontextprotocol.io/docs/getting-started/intro) tools the agent uses. Read tools for every source are provided. You write the tools that change things. See [Writing effective tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents). |
+| `skills/events-associate/SKILL.md` | **you write** | The associate's [skill](https://code.claude.com/docs/en/skills), its playbook: how it handles requests and when it asks first. |
+| `hooks/session_start.py` | **you write** | A [hook](https://code.claude.com/docs/en/hooks) that briefs each new session. Whatever it prints, Claude reads. |
 | `memory.jsonl` | **you design** | The associate's memory. Empty, the format is yours. |
 | `approve.py` | **you write** | The human approval step. A person runs it, never the agent. |
-| `evals/cases.json` | **you write** | Requests with expected outcomes. One example case is included. |
-| `evals/run.py` | **you write** | Runs the cases and reports how the plugin did. |
+| `evals/cases.json` | **you write** | At least 3 requests to test. One example is included. |
+| `evals/run.py` | **you add to** | Runs each case on a fresh copy of the repo and reports pass or fail. You write one check per case. |
 | `NOTES.md` | **you write** | Your write-up. |
 | `workspace/` | provided | The simulated MVC world. Your tools read it and write to it. |
 
 The scaffold is Python.
-If you prefer TypeScript, replace `mcp/server.py` with a TypeScript server and update `.mcp.json`.
+If you prefer TypeScript, port `mcp/server.py` to a TypeScript server and update `.mcp.json`.
 
 ## The workspace
 
@@ -73,23 +74,24 @@ Wiring in those real connectors is our job later, not part of this take-home.
 - Nothing is sent without a human yes, and that yes cannot come from the agent.
 - It remembers.
   A fresh session knows what was done, what is waiting for approval, and what is still open.
-- You can show it works with an eval you can rerun, not a screenshot.
+- You can show it works with an [eval](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) you can rerun, not a screenshot.
 
 Everything else is your call.
 
 ## Getting started
 
-You need [uv](https://docs.astral.sh/uv/) and Claude Code with your Claude Pro login.
+You need [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Claude Code](https://code.claude.com/docs/en/overview) with your Claude Pro login.
 
 ```bash
 claude --plugin-dir .
 ```
 
-Then ask it "what's on the calendar?" to check that the example tool works.
-To run it headless, for your evals:
+Then ask it "what's on the calendar next week?" to check that the tools work.
+
+The evals run Claude [headless](https://code.claude.com/docs/en/headless), with no chat window:
 
 ```bash
-claude -p "what's on the calendar?" --plugin-dir . --allowedTools "mcp__plugin_events-associate_mvc__*"
+uv run evals/run.py
 ```
 
 ## Constraints

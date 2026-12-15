@@ -4,7 +4,8 @@
     "name": "iris.delorme",
     "real_name": "Iris Delorme",
     "profile": {
-      "title": "Director of Events"
+      "title": "Director of Events",
+      "email": "iris.delorme@mail.mcgill.ca"
     }
   },
   {
@@ -12,7 +13,8 @@
     "name": "maya.chen",
     "real_name": "Maya Chen",
     "profile": {
-      "title": "Events Associate"
+      "title": "Events Associate",
+      "email": "maya.chen@mail.mcgill.ca"
     }
   },
   {
@@ -20,7 +22,8 @@
     "name": "leo.tremblay",
     "real_name": "Léo Tremblay",
     "profile": {
-      "title": "Events Associate"
+      "title": "Events Associate",
+      "email": "leo.tremblay@mail.mcgill.ca"
     }
   },
   {
@@ -28,7 +31,8 @@
     "name": "priya.nair",
     "real_name": "Priya Nair",
     "profile": {
-      "title": "Events Associate"
+      "title": "Events Associate",
+      "email": "priya.nair@mail.mcgill.ca"
     }
   }
 ]
