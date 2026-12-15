@@ -1,0 +1,2316 @@
+{
+  "exported_at": "2027-02-10T18:00-05:00",
+  "threads": [
+    {
+      "thread_id": "th_001",
+      "messages": [
+        {
+          "message_id": "<m0130.2027@mail>",
+          "from": "Marie-Ève Vachon <marieeve.vachon93@gmail.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-16T10:40-05:00",
+          "body": "Hi Léo, replying from my personal email since my work inbox is a mess this month. Yes, I'm in for the 11th!\n\nMarie-Ève"
+        }
+      ],
+      "subject": "Scarlet Pitch"
+    },
+    {
+      "thread_id": "th_002",
+      "messages": [
+        {
+          "message_id": "<m0059.2027@mail>",
+          "from": "Maude Dubois <maude.dubois44@gmail.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-14T03:53-05:00",
+          "body": "Hi Priya, replying from my personal email since my work inbox is a mess this month. Yes, I'm in for the 11th!\n\nMaude"
+        }
+      ],
+      "subject": "Scarlet Pitch"
+    },
+    {
+      "thread_id": "th_003",
+      "messages": [
+        {
+          "message_id": "<m0001.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "annesophie.fournier@riviere.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-13T11:00-05:00",
+          "body": "Hi Anne-Sophie,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0002.2027@mail>",
+          "from": "Anne-Sophie Fournier <annesophie.fournier@riviere.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-16T19:00-05:00",
+          "body": "Bonjour, merci d'avoir pensé à nous, mais ce ne sera pas possible cette fois-ci.\n\nAnne-Sophie Fournier\nAssociate, Rivière Ventures\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_004",
+      "messages": [
+        {
+          "message_id": "<m0147.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "nicolas@quantagrid.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-06T15:58-05:00",
+          "body": "Hi Nicolas,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Quanta Grid to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0148.2027@mail>",
+          "from": "Hana Desjardins <hana@quantagrid.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-10T02:58-05:00",
+          "body": "Hi Léo, Nicolas forwarded me your note since they're travelling. Quanta Grid is in! I'll be the one pitching.\n\nHana Desjardins\nCTO, Quanta Grid"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_005",
+      "messages": [
+        {
+          "message_id": "<m0149.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "benjamin@sablesecurity.com"
+          ],
+          "cc": [],
+          "date": "2027-01-16T17:38-05:00",
+          "body": "Hi Benjamin,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Sable Security to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_006",
+      "messages": [
+        {
+          "message_id": "<m0038.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "hana@maisonneuve.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-08T12:36-05:00",
+          "body": "Hi Hana,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0039.2027@mail>",
+          "from": "Hana Schmidt <hana@maisonneuve.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-08T17:36-05:00",
+          "body": "Should be able to make it, but let me confirm closer to the date.\n\nHana Schmidt\nGeneral Partner, Maisonneuve Partners"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_007",
+      "messages": [
+        {
+          "message_id": "<m0091.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "aroy@braidhealth.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-12T11:25-05:00",
+          "body": "Hi Antoine,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Braid Health to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0092.2027@mail>",
+          "from": "Antoine Roy <aroy@braidhealth.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-14T14:25-05:00",
+          "body": "Hi Léo,\n\nYes, Braid Health would love to pitch. We'll have the deck ready by the deadline.\n\nAntoine Roy\nCEO, Braid Health"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_008",
+      "messages": [
+        {
+          "message_id": "<m0139.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "marieeve.fournier@arboranalytics.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-17T11:43-05:00",
+          "body": "Hi Marie-Ève,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Arbor Analytics to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0140.2027@mail>",
+          "from": "Marie-Ève Fournier <marieeve.fournier@arboranalytics.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-21T06:43-05:00",
+          "body": "We'd love to, but our CEO is in San Francisco that week. Maybe next semester?\n\nMarie-Ève Fournier\nFounder, Arbor Analytics\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_009",
+      "messages": [
+        {
+          "message_id": "<m0056.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "noemie@quarry.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-16T09:15-05:00",
+          "body": "Hi Noémie,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0057.2027@mail>",
+          "from": "Noémie Mensah <noemie@quarry.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-18T19:15-05:00",
+          "body": "Hi Priya, no problem at all, I'm in.\n\nNoémie Mensah\nGeneral Partner, Quarry Capital"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_010",
+      "messages": [
+        {
+          "message_id": "<m0129.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "marieeve@solenne.ai"
+          ],
+          "cc": [],
+          "date": "2027-01-11T16:40-05:00",
+          "body": "Hi Marie-Ève,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Solenne to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_011",
+      "messages": [
+        {
+          "message_id": "<m0049.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "elena@outremont.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-18T12:21-05:00",
+          "body": "Hi Elena,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0050.2027@mail>",
+          "from": "Elena Sato <elena@outremont.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-19T18:21-05:00",
+          "body": "Before I commit, what time would judges need to arrive, and is there a scoring rubric?\n\nElena Sato\nSenior Associate, Outremont Capital\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_012",
+      "messages": [
+        {
+          "message_id": "<m0135.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "wei@clearpathroboticslab.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-12T15:50-05:00",
+          "body": "Hi Wei,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Clearpath Robotics Lab to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0136.2027@mail>",
+          "from": "Wei Silva <wei@clearpathroboticslab.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-15T07:50-05:00",
+          "body": "We're in. Can we bring a second cofounder on stage for the Q&A?\n\nWei Silva\nCo-founder, Clearpath Robotics Lab"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_013",
+      "messages": [
+        {
+          "message_id": "<m0122.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "kenji.moreau@pebblepay.com"
+          ],
+          "cc": [],
+          "date": "2027-01-09T12:10-05:00",
+          "body": "Hi Kenji,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Pebble Pay to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0123.2027@mail>",
+          "from": "Mail Delivery Subsystem <mailer-daemon@googlemail.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-09T12:11-05:00",
+          "body": "** Address not found **\n\nYour message wasn't delivered to kenji.moreau@pebblepay.com because the address couldn't be found, or is unable to receive mail.\n\nThe response from the remote server was:\n550 5.1.1 The email account that you tried to reach does not exist."
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_014",
+      "messages": [
+        {
+          "message_id": "<m0072.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "sarah.rossi@lachinegrowth.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-15T14:03-05:00",
+          "body": "Hi Sarah,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0073.2027@mail>",
+          "from": "Sarah Rossi <sarah.rossi@lachinegrowth.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-19T16:03-05:00",
+          "body": "Bonjour, merci d'avoir pensé à nous, mais ce ne sera pas possible cette fois-ci.\n\nSarah Rossi\nSenior Associate, Lachine Growth"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_015",
+      "messages": [
+        {
+          "message_id": "<m0003.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "gabrielle@montroyalseed.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-12T16:49-05:00",
+          "body": "Hi Gabrielle,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0004.2027@mail>",
+          "from": "Gabrielle Dubois <gabrielle@montroyalseed.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-13T07:49-05:00",
+          "body": "Thanks for reaching out. I won't be able to make it, but I'm happy to share the event with my network.\n\nGabrielle Dubois\nInvestment Analyst, Mont-Royal Seed"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_016",
+      "messages": [
+        {
+          "message_id": "<m0070.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "tlambert@fieldstonevc.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-18T14:59-05:00",
+          "body": "Hi Thomas,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0071.2027@mail>",
+          "from": "Wei Nguyen <wei@fieldstonevc.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-24T03:59-05:00",
+          "body": "Hi Priya,\n\nI'm writing on behalf of Thomas Lambert, who would be glad to judge Scarlet Pitch on February 11. Please send any details to me and I'll make sure they land in the calendar.\n\nBest,\nWei Nguyen\nExecutive Assistant to Thomas Lambert, Fieldstone VC"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_017",
+      "messages": [
+        {
+          "message_id": "<m0034.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "ravi@fieldstonevc.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-18T10:53-05:00",
+          "body": "Hi Ravi,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0035.2027@mail>",
+          "from": "Ravi Gauthier <ravi@fieldstonevc.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-23T17:53-05:00",
+          "body": "Wouldn't miss it. Send over the details when you have them.\n\nRavi Gauthier\nAssociate, Fieldstone VC\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_018",
+      "messages": [
+        {
+          "message_id": "<m0143.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "ivy.stpierre@lanternlegal.ai"
+          ],
+          "cc": [],
+          "date": "2027-01-12T10:27-05:00",
+          "body": "Hi Ivy,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Lantern Legal to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0144.2027@mail>",
+          "from": "Ivy St-Pierre <ivy.stpierre@lanternlegal.ai>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-15T05:27-05:00",
+          "body": "Hi Léo, appreciate you thinking of Lantern Legal. We're going to pass on this one.\n\nIvy St-Pierre\nCEO & Co-founder, Lantern Legal"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_019",
+      "messages": [
+        {
+          "message_id": "<m0107.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "hbianchi@versolabs.io"
+          ],
+          "cc": [],
+          "date": "2027-01-19T13:00-05:00",
+          "body": "Hi Hugo,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Verso Labs to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0108.2027@mail>",
+          "from": "Hugo Bianchi <hbianchi@versolabs.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-23T07:00-05:00",
+          "body": "Count us in. No need to convince us twice.\n\nHugo Bianchi\nFounder, Verso Labs"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_020",
+      "messages": [
+        {
+          "message_id": "<m0133.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "zoe@mosaicmed.ai"
+          ],
+          "cc": [],
+          "date": "2027-01-06T14:46-05:00",
+          "body": "Hi Zoé,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Mosaic Med to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0134.2027@mail>",
+          "from": "Zoé Morin <zoe@mosaicmed.ai>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-12T05:46-05:00",
+          "body": "Hi Léo, appreciate you thinking of Mosaic Med. We're going to pass on this one.\n\nZoé Morin\nFounder, Mosaic Med"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_021",
+      "messages": [
+        {
+          "message_id": "<m0021.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "raphael@saintlaurent.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-07T10:52-05:00",
+          "body": "Hi Raphaël,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0022.2027@mail>",
+          "from": "Raphaël Menon <raphael@saintlaurent.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-07T11:52-05:00",
+          "body": "I'd love to, but I have a conflict on the 11th. Good luck with the event!\n\nRaphaël Menon\nSenior Associate, Saint-Laurent Partners"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_022",
+      "messages": [
+        {
+          "message_id": "<m0118.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "gleclerc@fernhill.com"
+          ],
+          "cc": [],
+          "date": "2027-01-11T09:42-05:00",
+          "body": "Hi Gabrielle,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Fernhill to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0119.2027@mail>",
+          "from": "Gabrielle Leclerc <gleclerc@fernhill.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-13T22:42-05:00",
+          "body": "Absolutely, we'll be there on the 11th. Thanks for the invite!\n\nGabrielle Leclerc\nCo-founder, Fernhill"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_023",
+      "messages": [
+        {
+          "message_id": "<m0005.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "laura@pinecrestfund.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-16T12:12-05:00",
+          "body": "Hi Laura,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0006.2027@mail>",
+          "from": "Laura Mensah <laura@pinecrestfund.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-22T00:12-05:00",
+          "body": "Hi! Yes, the 11th works for me. Looking forward to it.\n\nLaura Mensah\nInvestment Analyst, Pinecrest Fund"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_024",
+      "messages": [
+        {
+          "message_id": "<m0165.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "hana.silva@cinder.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-17T12:50-05:00",
+          "body": "Hi Hana,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Cinder to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_025",
+      "messages": [
+        {
+          "message_id": "<m0095.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "zmoreau@ferrous.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-15T13:28-05:00",
+          "body": "Hi Zoé,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Ferrous to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0096.2027@mail>",
+          "from": "Zoé Moreau <zmoreau@ferrous.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-15T13:30-05:00",
+          "body": "Thank you for your email. I am out of the office until February 16 with limited access to email. For urgent matters, please contact office@ferrous.ca.",
+          "headers": {
+            "Auto-Submitted": "auto-replied"
+          }
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_026",
+      "messages": [
+        {
+          "message_id": "<m0124.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "vbelanger@wavecrest.com"
+          ],
+          "cc": [],
+          "date": "2027-01-05T13:04-05:00",
+          "body": "Hi Victor,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Wavecrest to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0125.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "vbelanger@wavecrest.com"
+          ],
+          "cc": [],
+          "date": "2027-01-18T13:04-05:00",
+          "body": "Just bumping this up in case it got buried!\n\nLéo Tremblay"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_027",
+      "messages": [
+        {
+          "message_id": "<m0085.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "amelie.patel@glacier.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-19T13:17-05:00",
+          "body": "Hi Amélie,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0086.2027@mail>",
+          "from": "Amélie Patel <amelie.patel@glacier.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-23T08:17-05:00",
+          "body": "Hi Priya,\n\nThanks for thinking of me. Happy to judge, count me in!\n\nAmélie Patel\nGeneral Partner, Glacier Capital\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_028",
+      "messages": [
+        {
+          "message_id": "<m0008.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "llachance@northlake.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-09T11:37-05:00",
+          "body": "Hi Laura,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0009.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "llachance@northlake.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-31T11:37-05:00",
+          "body": "Just bumping this up in case it got buried!\n\nMaya Chen"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_029",
+      "messages": [
+        {
+          "message_id": "<m0159.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "ldesjardins@zephyrair.io"
+          ],
+          "cc": [],
+          "date": "2027-01-06T09:17-05:00",
+          "body": "Hi Leila,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Zephyr Air to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0160.2027@mail>",
+          "from": "Leila Desjardins <ldesjardins@zephyrair.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-10T16:17-05:00",
+          "body": "Is there a fee to pitch? And will the pitches be recorded? Want to check with my cofounder first.\n\nLeila Desjardins\nCo-founder, Zephyr Air\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_030",
+      "messages": [
+        {
+          "message_id": "<m0141.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "kevin.cote@kinetiq.io"
+          ],
+          "cc": [],
+          "date": "2027-01-18T16:23-05:00",
+          "body": "Hi Kevin,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Kinetiq to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0142.2027@mail>",
+          "from": "Kevin Côté <kevin.cote@kinetiq.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-19T22:23-05:00",
+          "body": "Count us in. No need to convince us twice.\n\nKevin Côté\nCEO, Kinetiq\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_031",
+      "messages": [
+        {
+          "message_id": "<m0105.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "simon.lachance@plinth.com"
+          ],
+          "cc": [],
+          "date": "2027-01-19T10:30-05:00",
+          "body": "Hi Simon,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Plinth to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0106.2027@mail>",
+          "from": "Sarah Caron <sarah@plinth.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-24T00:30-05:00",
+          "body": "Hi Léo, Simon forwarded me your note since they're travelling. Plinth is in! I'll be the one pitching.\n\nSarah Caron\nCTO, Plinth"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_032",
+      "messages": [
+        {
+          "message_id": "<m0154.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "hana@wildfloweredu.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-18T16:02-05:00",
+          "body": "Hi Hana,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Wildflower Edu to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0155.2027@mail>",
+          "from": "Hana Zhou <hana@wildfloweredu.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-18T16:04-05:00",
+          "body": "Thank you for your email. I am out of the office until January 20 with limited access to email. For urgent matters, please contact office@wildfloweredu.ca."
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_033",
+      "messages": [
+        {
+          "message_id": "<m0137.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "jerome@brightloom.io"
+          ],
+          "cc": [],
+          "date": "2027-01-08T16:50-05:00",
+          "body": "Hi Jérôme,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Brightloom to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0138.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "jerome@brightloom.io"
+          ],
+          "cc": [],
+          "date": "2027-01-29T16:50-05:00",
+          "body": "Just bumping this up in case it got buried!\n\nLéo Tremblay"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_034",
+      "messages": [
+        {
+          "message_id": "<m0101.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "jasper.zhou@nordvikbio.com"
+          ],
+          "cc": [],
+          "date": "2027-01-07T17:10-05:00",
+          "body": "Hi Jasper,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Nordvik Bio to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0102.2027@mail>",
+          "from": "Jasper Zhou <jasper.zhou@nordvikbio.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-11T08:10-05:00",
+          "body": "Count us in. No need to convince us twice.\n\nJasper Zhou\nCEO, Nordvik Bio"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_035",
+      "messages": [
+        {
+          "message_id": "<m0146.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "victor.desjardins@parcelpal.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-07T14:45-05:00",
+          "body": "Hi Victor,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Parcel Pal to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_036",
+      "messages": [
+        {
+          "message_id": "<m0111.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "zlaflamme@lumio.io"
+          ],
+          "cc": [],
+          "date": "2027-01-12T16:55-05:00",
+          "body": "Hi Zoé,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Lumio to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0112.2027@mail>",
+          "from": "Zoé Laflamme <zlaflamme@lumio.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-17T07:55-05:00",
+          "body": "Count us in. No need to convince us twice.\n\nZoé Laflamme\nFounder, Lumio\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_037",
+      "messages": [
+        {
+          "message_id": "<m0109.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "nicolas.abboud@cobaltcare.ai"
+          ],
+          "cc": [],
+          "date": "2027-01-07T10:36-05:00",
+          "body": "Hi Nicolas,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Cobalt Care to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0110.2027@mail>",
+          "from": "Nicolas Abboud <nicolas.abboud@cobaltcare.ai>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-07T17:36-05:00",
+          "body": "Thanks for the invitation! We're heads-down on our raise right now so we'll sit this one out.\n\nNicolas Abboud\nCo-founder, Cobalt Care"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_038",
+      "messages": [
+        {
+          "message_id": "<m0099.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "clambert@mapleloop.io"
+          ],
+          "cc": [],
+          "date": "2027-01-13T17:30-05:00",
+          "body": "Hi Clara,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Mapleloop to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0100.2027@mail>",
+          "from": "Clara Lambert <clambert@mapleloop.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-14T02:30-05:00",
+          "body": "Hi Léo,\n\nYes, Mapleloop would love to pitch. We'll have the deck ready by the deadline.\n\nClara Lambert\nCo-founder, Mapleloop"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_039",
+      "messages": [
+        {
+          "message_id": "<m0161.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "sofia.lambert@atelierops.io"
+          ],
+          "cc": [],
+          "date": "2027-01-14T16:16-05:00",
+          "body": "Hi Sofia,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Atelier Ops to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0162.2027@mail>",
+          "from": "Sofia Lambert <sofia.lambert@atelierops.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-16T06:16-05:00",
+          "body": "We'd love to, but our CEO is in San Francisco that week. Maybe next semester?\n\nSofia Lambert\nCEO & Co-founder, Atelier Ops"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_040",
+      "messages": [
+        {
+          "message_id": "<m0053.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "flachance@pinecrestfund.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-16T17:41-05:00",
+          "body": "Hi Frédéric,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0054.2027@mail>",
+          "from": "Frédéric Lachance <flachance@pinecrestfund.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-16T17:42-05:00",
+          "body": "Thank you for your email. I am out of the office until January 22 with limited access to email. For urgent matters, please contact office@pinecrestfund.vc."
+        },
+        {
+          "message_id": "<m0055.2027@mail>",
+          "from": "Frédéric Lachance <flachance@pinecrestfund.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-02-04T17:41-05:00",
+          "body": "Hi Maya, no problem at all, I'm in.\n\nFrédéric Lachance\nPrincipal, Pinecrest Fund\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_041",
+      "messages": [
+        {
+          "message_id": "<m0150.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "sofia.dubois@terrapin.io"
+          ],
+          "cc": [],
+          "date": "2027-01-17T10:02-05:00",
+          "body": "Hi Sofia,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Terrapin to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0151.2027@mail>",
+          "from": "Sofia Dubois <sofia.dubois@terrapin.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-20T16:02-05:00",
+          "body": "Pencil us in for now. I'll get back to you once our travel plans are set.\n\nSofia Dubois\nCEO & Co-founder, Terrapin\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_042",
+      "messages": [
+        {
+          "message_id": "<m0076.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "fouellet@ironbarkvc.com"
+          ],
+          "cc": [],
+          "date": "2027-01-12T15:47-05:00",
+          "body": "Hi Fatima,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_043",
+      "messages": [
+        {
+          "message_id": "<m0040.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "elena.boucher@saintlaurent.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-16T10:09-05:00",
+          "body": "Hi Elena,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0041.2027@mail>",
+          "from": "Mail Delivery Subsystem <mailer-daemon@googlemail.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-16T10:10-05:00",
+          "body": "** Address not found **\n\nYour message wasn't delivered to elena.boucher@saintlaurent.ca because the address couldn't be found, or is unable to receive mail.\n\nThe response from the remote server was:\n550 5.1.1 The email account that you tried to reach does not exist."
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_044",
+      "messages": [
+        {
+          "message_id": "<m0166.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "camille@dovetail.ai"
+          ],
+          "cc": [],
+          "date": "2027-01-12T12:32-05:00",
+          "body": "Hi Camille,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Dovetail to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0167.2027@mail>",
+          "from": "Camille Laflamme <camille@dovetail.ai>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-15T21:32-05:00",
+          "body": "Salut! Oui, ça me fait plaisir. À bientôt!\n\nCamille Laflamme\nCEO, Dovetail\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_045",
+      "messages": [
+        {
+          "message_id": "<m0097.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "matheo@kitebase.com"
+          ],
+          "cc": [],
+          "date": "2027-01-07T17:58-05:00",
+          "body": "Hi Mathéo,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Kitebase to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0098.2027@mail>",
+          "from": "Mathéo Boucher <matheo@kitebase.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-09T13:58-05:00",
+          "body": "Bonjour Léo,\n\nMerci beaucoup pour l'invitation. Malheureusement, je ne serai pas disponible le 11. Au plaisir de collaborer une prochaine fois!\n\nMathéo Boucher\nFounder, Kitebase"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_046",
+      "messages": [
+        {
+          "message_id": "<m0017.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "fmenon@glacier.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-09T09:51-05:00",
+          "body": "Hi Fatima,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0018.2027@mail>",
+          "from": "Fatima Menon <fmenon@glacier.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-15T01:51-05:00",
+          "body": "Hi Priya,\n\nThanks for the invite. Unfortunately I'm travelling that week, so I'll have to pass this time. Please keep me in mind for the next one!\n\nFatima Menon\nAssociate, Glacier Capital"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_047",
+      "messages": [
+        {
+          "message_id": "<m0074.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "sarah@boreal.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-06T11:30-05:00",
+          "body": "Hi Sarah,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0075.2027@mail>",
+          "from": "Sarah Paquette <sarah@boreal.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-06T19:30-05:00",
+          "body": "Hi Priya,\n\nThanks for thinking of me. Happy to judge, count me in!\n\nSarah Paquette\nSenior Associate, Boreal Ventures\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_048",
+      "messages": [
+        {
+          "message_id": "<m0083.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "catherine.desjardins@lumenfund.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-19T09:27-05:00",
+          "body": "Hi Catherine,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_049",
+      "messages": [
+        {
+          "message_id": "<m0036.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "sofia.cote@keystoneangels.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-13T10:09-05:00",
+          "body": "Hi Sofia,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0037.2027@mail>",
+          "from": "Sofia Côté <sofia.cote@keystoneangels.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-16T17:09-05:00",
+          "body": "Hi Priya,\n\nThanks for thinking of me. Happy to judge, count me in!\n\nSofia Côté\nGeneral Partner, Keystone Angels"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_050",
+      "messages": [
+        {
+          "message_id": "<m0174.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "jmenon@riviere.vc"
+          ],
+          "cc": [],
+          "date": "2027-02-05T10:13-05:00",
+          "body": "Hi Julia,\n\nThanks so much for coming to the Winter Founders Mixer last night! Photos are up here: https://drive.google.com/drive/folders/1WinterMixer2027-mvc-photos\n\nHope to see you at Scarlet Pitch.\n\nMaya\nEvents Associate | McGill Ventures"
+        }
+      ],
+      "subject": "Thanks for coming to the Winter Founders Mixer!"
+    },
+    {
+      "thread_id": "th_051",
+      "messages": [
+        {
+          "message_id": "<m0007.2027@mail>",
+          "from": "Laura Mensah <laura@pinecrestfund.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-02-06T12:12-05:00",
+          "body": "Bad news, I have to cancel. A family thing came up. Really sorry!\n\nLaura Mensah\nInvestment Analyst, Pinecrest Fund"
+        }
+      ],
+      "subject": "Scarlet Pitch: change of plans"
+    },
+    {
+      "thread_id": "th_052",
+      "messages": [
+        {
+          "message_id": "<m0012.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "hana@copperleaf.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-19T12:09-05:00",
+          "body": "Hi Hana,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0013.2027@mail>",
+          "from": "Hana Cloutier <hana@copperleaf.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-24T01:09-05:00",
+          "body": "Bonjour Maya,\n\nAvec plaisir! Je serai présent le 11 février.\n\nMerci pour l'invitation,\nHana Cloutier\nVenture Partner, Copperleaf Ventures"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_053",
+      "messages": [
+        {
+          "message_id": "<m0010.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "hugo@basalt.com"
+          ],
+          "cc": [],
+          "date": "2027-01-18T09:05-05:00",
+          "body": "Hi Hugo,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0011.2027@mail>",
+          "from": "Mail Delivery Subsystem <mailer-daemon@googlemail.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-18T09:06-05:00",
+          "body": "** Address not found **\n\nYour message wasn't delivered to hugo@basalt.com because the address couldn't be found, or is unable to receive mail.\n\nThe response from the remote server was:\n550 5.1.1 The email account that you tried to reach does not exist."
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_054",
+      "messages": [
+        {
+          "message_id": "<m0156.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "ebelanger@yondertravel.io"
+          ],
+          "cc": [],
+          "date": "2027-01-10T10:40-05:00",
+          "body": "Hi Elena,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Yonder Travel to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0157.2027@mail>",
+          "from": "Elena Bélanger <ebelanger@yondertravel.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-11T23:40-05:00",
+          "body": "Absolutely, we'll be there on the 11th. Thanks for the invite!\n\nElena Bélanger\nCEO, Yonder Travel"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_055",
+      "messages": [
+        {
+          "message_id": "<m0077.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "ygagnon@outremont.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-07T17:14-05:00",
+          "body": "Hi Yusuf,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0078.2027@mail>",
+          "from": "Yusuf Gagnon <ygagnon@outremont.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-13T06:14-05:00",
+          "body": "Wouldn't miss it. Send over the details when you have them.\n\nYusuf Gagnon\nSenior Associate, Outremont Capital\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_056",
+      "messages": [
+        {
+          "message_id": "<m0089.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "cmartel@larkspurai.io"
+          ],
+          "cc": [],
+          "date": "2027-01-09T17:27-05:00",
+          "body": "Hi Catherine,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Larkspur AI to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0090.2027@mail>",
+          "from": "Catherine Martel <cmartel@larkspurai.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-12T22:27-05:00",
+          "body": "Thanks for the invitation! We're heads-down on our raise right now so we'll sit this one out.\n\nCatherine Martel\nCo-founder, Larkspur AI"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_057",
+      "messages": [
+        {
+          "message_id": "<m0126.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "maximilien.silva@inkwell.ai"
+          ],
+          "cc": [],
+          "date": "2027-01-05T12:39-05:00",
+          "body": "Hi Maximilien,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Inkwell to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0127.2027@mail>",
+          "from": "Maximilien Silva <maximilien.silva@inkwell.ai>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-05T12:40-05:00",
+          "body": "Thank you for your email. I am out of the office until January 22 with limited access to email. For urgent matters, please contact office@inkwell.ai."
+        },
+        {
+          "message_id": "<m0128.2027@mail>",
+          "from": "Maximilien Silva <maximilien.silva@inkwell.ai>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-24T12:39-05:00",
+          "body": "We're in! Thanks so much for the opportunity, the team is excited.\n\nMaximilien Silva\nCEO & Co-founder, Inkwell"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_058",
+      "messages": [
+        {
+          "message_id": "<m0060.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "nicolas@harbourline.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-09T12:17-05:00",
+          "body": "Hi Nicolas,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0061.2027@mail>",
+          "from": "Daniel Haddad <daniel@harbourline.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-10T19:17-05:00",
+          "body": "Hi Maya,\n\nI'm writing on behalf of Nicolas Bélanger, who would be glad to judge Scarlet Pitch on February 11. Please send any details to me and I'll make sure they land in the calendar.\n\nBest,\nDaniel Haddad\nExecutive Assistant to Nicolas Bélanger, Harbourline Ventures"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_059",
+      "messages": [
+        {
+          "message_id": "<m0168.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "maude@emberhealth.io"
+          ],
+          "cc": [],
+          "date": "2027-01-08T17:05-05:00",
+          "body": "Hi Maude,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Ember Health to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0169.2027@mail>",
+          "from": "Maude Gauthier <maude@emberhealth.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-12T21:05-05:00",
+          "body": "Je pense qu'on pourra y être, je vous confirme la semaine prochaine.\n\nMaude Gauthier\nCEO, Ember Health"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_060",
+      "messages": [
+        {
+          "message_id": "<m0029.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "aisha@maisonneuve.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-16T10:28-05:00",
+          "body": "Hi Aisha,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0030.2027@mail>",
+          "from": "Aisha Abboud <aisha@maisonneuve.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [
+            "Gabrielle Gagnon <gabrielle.gagnon@maisonneuve.ca>"
+          ],
+          "date": "2027-01-19T13:28-05:00",
+          "body": "Hi Maya,\n\nI'm away that week, unfortunately. I've cc'd my colleague Gabrielle Gagnon, who covers our pre-seed investments and would be a great judge in my place.\n\nAisha Abboud\nGeneral Partner, Maisonneuve Partners\n\nSent from my iPhone"
+        },
+        {
+          "message_id": "<m0031.2027@mail>",
+          "from": "Gabrielle Gagnon <gabrielle.gagnon@maisonneuve.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [
+            "Aisha Abboud <aisha@maisonneuve.ca>"
+          ],
+          "date": "2027-01-19T16:28-05:00",
+          "body": "Thanks Aisha! Happy to step in. See you on the 11th.\n\nGabrielle Gagnon\nAssociate, Maisonneuve Partners"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_061",
+      "messages": [
+        {
+          "message_id": "<m0032.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "osilva@boreal.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-10T16:01-05:00",
+          "body": "Hi Omar,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0033.2027@mail>",
+          "from": "Omar Silva <osilva@boreal.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-16T10:01-05:00",
+          "body": "Salut! Oui, ça me fait plaisir. À bientôt!\n\nOmar Silva\nSenior Associate, Boreal Ventures\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_062",
+      "messages": [
+        {
+          "message_id": "<m0173.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "sarah@boreal.ca"
+          ],
+          "cc": [],
+          "date": "2027-02-05T10:12-05:00",
+          "body": "Hi Sarah,\n\nThanks so much for coming to the Winter Founders Mixer last night! Photos are up here: https://drive.google.com/drive/folders/1WinterMixer2027-mvc-photos\n\nHope to see you at Scarlet Pitch.\n\nMaya\nEvents Associate | McGill Ventures"
+        }
+      ],
+      "subject": "Thanks for coming to the Winter Founders Mixer!"
+    },
+    {
+      "thread_id": "th_063",
+      "messages": [
+        {
+          "message_id": "<m0027.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "kevin@lachinegrowth.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-08T09:36-05:00",
+          "body": "Hi Kevin,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0028.2027@mail>",
+          "from": "Kevin Menon <kevin@lachinegrowth.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-12T10:36-05:00",
+          "body": "Sounds great, I'll be there.\n\nKevin Menon\nVenture Partner, Lachine Growth"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_064",
+      "messages": [
+        {
+          "message_id": "<m0172.2027@mail>",
+          "from": "Northern Snacks Co <partnerships@northernsnacks.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-19T15:12-05:00",
+          "body": "Hi there! Saw you have an event coming up. We'd love to sponsor snacks for Scarlet Pitch, just reply with your expected headcount. Cheers, Dana"
+        }
+      ],
+      "subject": "Snacks for your event?"
+    },
+    {
+      "thread_id": "th_065",
+      "messages": [
+        {
+          "message_id": "<m0145.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "marcandre@nimbusnotes.com"
+          ],
+          "cc": [],
+          "date": "2027-01-15T17:42-05:00",
+          "body": "Hi Marc-André,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Nimbus Notes to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_066",
+      "messages": [
+        {
+          "message_id": "<m0046.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "chloe@ironbarkvc.com"
+          ],
+          "cc": [],
+          "date": "2027-01-07T12:55-05:00",
+          "body": "Hi Chloé,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0047.2027@mail>",
+          "from": "Chloé Paquette <chloe@ironbarkvc.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-09T01:55-05:00",
+          "body": "Hi! Yes, the 11th works for me. Looking forward to it.\n\nChloé Paquette\nPrincipal, Ironbark VC"
+        },
+        {
+          "message_id": "<m0048.2027@mail>",
+          "from": "Chloé Paquette <chloe@ironbarkvc.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-21T12:55-05:00",
+          "body": "Hi Priya,\n\nUnfortunately we have to pull out. Our lead engineer just left and we can't have a demo ready in time.\n\nChloé Paquette\nPrincipal, Ironbark VC"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_067",
+      "messages": [
+        {
+          "message_id": "<m0170.2027@mail>",
+          "from": "Bookings | BDC Espace <bookings@bdc-espace.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-28T11:04-05:00",
+          "body": "Hi McGill Ventures team,\n\nYour booking is confirmed for Thursday, February 11, 4:00-9:00pm (Salle Atrium, capacity 80). Please send the final headcount by February 9.\n\nBDC Espace"
+        }
+      ],
+      "subject": "Booking confirmed: Scarlet Pitch, Feb 11"
+    },
+    {
+      "thread_id": "th_068",
+      "messages": [
+        {
+          "message_id": "<m0064.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "jerome@verdun.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-13T10:24-05:00",
+          "body": "Hi Jérôme,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0065.2027@mail>",
+          "from": "Jérôme Boucher <jerome@verdun.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-16T03:24-05:00",
+          "body": "Count me in! Quick question: is there parking near the venue?\n\nJérôme Boucher\nVenture Partner, Verdun Ventures"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_069",
+      "messages": [
+        {
+          "message_id": "<m0042.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "elena.boucher14@gmail.com"
+          ],
+          "cc": [],
+          "date": "2027-01-17T13:09-05:00",
+          "body": "Hi Elena,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0043.2027@mail>",
+          "from": "Elena Boucher <elena.boucher14@gmail.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-17T18:09-05:00",
+          "body": "Hi Priya,\n\nThanks for thinking of me. Happy to judge, count me in!\n\nElena Boucher\nVenture Partner, Saint-Laurent Partners"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_070",
+      "messages": [
+        {
+          "message_id": "<m0044.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "jmenon@riviere.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-05T17:52-05:00",
+          "body": "Hi Julia,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0045.2027@mail>",
+          "from": "Julia Menon <jmenon@riviere.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-06T11:52-05:00",
+          "body": "Hi! Yes, the 11th works for me. Looking forward to it.\n\nJulia Menon\nInvestment Analyst, Rivière Ventures"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_071",
+      "messages": [
+        {
+          "message_id": "<m0081.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "fatima.novak@harbourline.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-06T16:17-05:00",
+          "body": "Hi Fatima,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0082.2027@mail>",
+          "from": "Fatima Novak <fatima.novak@harbourline.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-07T09:17-05:00",
+          "body": "I can't say no to McGill Ventures :) See you on the 11th.\n\nFatima Novak\nVenture Partner, Harbourline Ventures"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_072",
+      "messages": [
+        {
+          "message_id": "<m0084.2027@mail>",
+          "from": "Catherine Desjardins <catherine.desjardins16@gmail.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-23T16:27-05:00",
+          "body": "Hi Priya, replying from my personal email since my work inbox is a mess this month. Yes, I'm in for the 11th!\n\nCatherine"
+        }
+      ],
+      "subject": "Scarlet Pitch"
+    },
+    {
+      "thread_id": "th_073",
+      "messages": [
+        {
+          "message_id": "<m0171.2027@mail>",
+          "from": "Luma <notifications@luma.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-02-08T09:30-05:00",
+          "body": "Scarlet Pitch has 12 new registrations this week. 74 guests are going."
+        }
+      ],
+      "subject": "Weekly update: Scarlet Pitch"
+    },
+    {
+      "thread_id": "th_074",
+      "messages": [
+        {
+          "message_id": "<m0116.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "catherine.pelletier@tandemrx.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-16T09:15-05:00",
+          "body": "Hi Catherine,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Tandem Rx to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0117.2027@mail>",
+          "from": "Catherine Pelletier <catherine.pelletier@tandemrx.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-21T11:15-05:00",
+          "body": "Hi Léo,\n\nYes, Tandem Rx would love to pitch. We'll have the deck ready by the deadline.\n\nCatherine Pelletier\nCEO, Tandem Rx"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_075",
+      "messages": [
+        {
+          "message_id": "<m0120.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "rgauthier@gradientgrove.io"
+          ],
+          "cc": [],
+          "date": "2027-01-18T15:26-05:00",
+          "body": "Hi Rémi,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Gradient Grove to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0121.2027@mail>",
+          "from": "Rémi Gauthier <rgauthier@gradientgrove.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-20T18:26-05:00",
+          "body": "Hi Léo,\n\nYes, Gradient Grove would love to pitch. We'll have the deck ready by the deadline.\n\nRémi Gauthier\nFounder, Gradient Grove"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_076",
+      "messages": [
+        {
+          "message_id": "<m0051.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "ines.murphy@keystoneangels.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-08T14:20-05:00",
+          "body": "Hi Inès,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0052.2027@mail>",
+          "from": "Inès Murphy <ines.murphy@keystoneangels.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [
+            "Philippe Fischer <philippe.fischer@keystoneangels.ca>"
+          ],
+          "date": "2027-01-09T20:20-05:00",
+          "body": "Hi Priya,\n\nI'm away that week, unfortunately. I've cc'd my colleague Philippe Fischer, who covers our pre-seed investments and would be a great judge in my place.\n\nInès Murphy\nGeneral Partner, Keystone Angels"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_077",
+      "messages": [
+        {
+          "message_id": "<m0062.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "hlambert@quarry.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-17T15:15-05:00",
+          "body": "Hi Hugo,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0063.2027@mail>",
+          "from": "Hugo Lambert <hlambert@quarry.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-17T15:17-05:00",
+          "body": "Thank you for your email. I am out of the office until February 16 with limited access to email. For urgent matters, please contact office@quarry.vc."
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_078",
+      "messages": [
+        {
+          "message_id": "<m0163.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "lcohen@bramble.com"
+          ],
+          "cc": [],
+          "date": "2027-01-15T12:43-05:00",
+          "body": "Hi Laura,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Bramble to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0164.2027@mail>",
+          "from": "Laura Cohen <lcohen@bramble.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-17T18:43-05:00",
+          "body": "Je pense qu'on pourra y être, je vous confirme la semaine prochaine.\n\nLaura Cohen\nCo-founder, Bramble\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_079",
+      "messages": [
+        {
+          "message_id": "<m0019.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "daniel.fournier@copperleaf.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-06T14:09-05:00",
+          "body": "Hi Daniel,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0020.2027@mail>",
+          "from": "Daniel Fournier <daniel.fournier@copperleaf.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-09T16:09-05:00",
+          "body": "I'd love to, but I have a conflict on the 11th. Good luck with the event!\n\nDaniel Fournier\nAssociate, Copperleaf Ventures"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_080",
+      "messages": [
+        {
+          "message_id": "<m0152.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "frederic@umbraenergy.ai"
+          ],
+          "cc": [],
+          "date": "2027-01-10T15:18-05:00",
+          "body": "Hi Frédéric,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Umbra Energy to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0153.2027@mail>",
+          "from": "Mail Delivery Subsystem <mailer-daemon@googlemail.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-10T15:19-05:00",
+          "body": "** Address not found **\n\nYour message wasn't delivered to frederic@umbraenergy.ai because the address couldn't be found, or is unable to receive mail.\n\nThe response from the remote server was:\n550 5.1.1 The email account that you tried to reach does not exist."
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_081",
+      "messages": [
+        {
+          "message_id": "<m0068.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "philippe@tessellate.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-12T17:34-05:00",
+          "body": "Hi Philippe,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0069.2027@mail>",
+          "from": "Philippe Tanaka <philippe@tessellate.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-14T00:34-05:00",
+          "body": "Unfortunately that evening doesn't work for me. Sorry, and best of luck!\n\nPhilippe Tanaka\nAssociate, Tessellate Capital"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_082",
+      "messages": [
+        {
+          "message_id": "<m0093.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "amelie@quillon.ai"
+          ],
+          "cc": [],
+          "date": "2027-01-15T10:48-05:00",
+          "body": "Hi Amélie,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Quillon to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0094.2027@mail>",
+          "from": "Amélie Côté <amelie@quillon.ai>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-15T11:48-05:00",
+          "body": "Count us in. No need to convince us twice.\n\nAmélie Côté\nCEO & Co-founder, Quillon"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_083",
+      "messages": [
+        {
+          "message_id": "<m0103.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "jkaur@halyard.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-08T09:33-05:00",
+          "body": "Hi Julia,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Halyard to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0104.2027@mail>",
+          "from": "Julia Kaur <jkaur@halyard.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-11T23:33-05:00",
+          "body": "Count us in. No need to convince us twice.\n\nJulia Kaur\nFounder, Halyard"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_084",
+      "messages": [
+        {
+          "message_id": "<m0131.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "mpatel@rootstock.ai"
+          ],
+          "cc": [],
+          "date": "2027-01-12T16:25-05:00",
+          "body": "Hi Maximilien,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Rootstock to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0132.2027@mail>",
+          "from": "Maximilien Patel <mpatel@rootstock.ai>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-14T00:25-05:00",
+          "body": "Bonjour Léo,\n\nAvec plaisir! Je serai présent le 11 février.\n\nMerci pour l'invitation,\nMaximilien Patel\nCEO, Rootstock"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_085",
+      "messages": [
+        {
+          "message_id": "<m0158.2027@mail>",
+          "from": "Elena Bélanger <ebelanger@yondertravel.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-25T10:40-05:00",
+          "body": "Hi Léo,\n\nUnfortunately we have to pull out. Our lead engineer just left and we can't have a demo ready in time.\n\nElena Bélanger\nCEO, Yonder Travel"
+        }
+      ],
+      "subject": "Scarlet Pitch: change of plans"
+    },
+    {
+      "thread_id": "th_086",
+      "messages": [
+        {
+          "message_id": "<m0066.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "oscar.dubois@verdun.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-13T17:50-05:00",
+          "body": "Hi Oscar,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0067.2027@mail>",
+          "from": "Oscar Dubois <oscar.dubois@verdun.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-13T17:52-05:00",
+          "body": "Thank you for your email. I am out of the office until January 20 with limited access to email. For urgent matters, please contact office@verdun.vc."
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_087",
+      "messages": [
+        {
+          "message_id": "<m0079.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "camille@basalt.com"
+          ],
+          "cc": [],
+          "date": "2027-01-09T13:29-05:00",
+          "body": "Hi Camille,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0080.2027@mail>",
+          "from": "Camille Nguyen <camille@basalt.com>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-10T08:29-05:00",
+          "body": "Wouldn't miss it. Send over the details when you have them.\n\nCamille Nguyen\nAssociate, Basalt Partners\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_088",
+      "messages": [
+        {
+          "message_id": "<m0023.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "laura.menon@tessellate.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-07T15:41-05:00",
+          "body": "Hi Laura,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0024.2027@mail>",
+          "from": "Laura Menon <laura.menon@tessellate.ca>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-13T00:41-05:00",
+          "body": "Should be able to make it, but let me confirm closer to the date.\n\nLaura Menon\nInvestment Analyst, Tessellate Capital\n\nSent from my iPhone"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_089",
+      "messages": [
+        {
+          "message_id": "<m0025.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "hugo.singh@northlake.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-05T12:04-05:00",
+          "body": "Hi Hugo,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0026.2027@mail>",
+          "from": "Hugo Singh <hugo.singh@northlake.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-11T01:04-05:00",
+          "body": "Unfortunately that evening doesn't work for me. Sorry, and best of luck!\n\nHugo Singh\nInvestment Analyst, Northlake Capital"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_090",
+      "messages": [
+        {
+          "message_id": "<m0113.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "ehaddad@stackwise.io"
+          ],
+          "cc": [],
+          "date": "2027-01-16T16:26-05:00",
+          "body": "Hi Emma,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Stackwise to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0115.2027@mail>",
+          "from": "Emma Haddad <ehaddad@stackwise.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-20T22:26-05:00",
+          "body": "Hi Léo, appreciate you thinking of Stackwise. We're going to pass on this one.\n\nEmma Haddad\nCEO, Stackwise"
+        },
+        {
+          "message_id": "<m0114.2027@mail>",
+          "from": "Emma Haddad <ehaddad@stackwise.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-02-03T16:26-05:00",
+          "body": "Hi Léo,\n\nUpdate: our plans changed and we can make it after all! Is there still a spot for Stackwise?\n\nEmma Haddad\nCEO, Stackwise"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    },
+    {
+      "thread_id": "th_091",
+      "messages": [
+        {
+          "message_id": "<m0014.2027@mail>",
+          "from": "Maya Chen <events@mcgillventures.ca>",
+          "to": [
+            "wei@montroyalseed.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-05T14:48-05:00",
+          "body": "Hi Wei,\n\nI'm Maya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nMaya Chen\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0015.2027@mail>",
+          "from": "Wei Ferreira <wei@montroyalseed.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [
+            "Rémi Côté <remi.cote@montroyalseed.vc>"
+          ],
+          "date": "2027-01-08T08:48-05:00",
+          "body": "Hi Maya,\n\nI'm away that week, unfortunately. I've cc'd my colleague Rémi Côté, who covers our pre-seed investments and would be a great judge in my place.\n\nWei Ferreira\nAssociate, Mont-Royal Seed"
+        },
+        {
+          "message_id": "<m0016.2027@mail>",
+          "from": "Rémi Côté <remi.cote@montroyalseed.vc>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [
+            "Wei Ferreira <wei@montroyalseed.vc>"
+          ],
+          "date": "2027-01-08T11:48-05:00",
+          "body": "Thanks Wei! Happy to step in. See you on the 11th.\n\nRémi Côté\nAssociate, Mont-Royal Seed"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_092",
+      "messages": [
+        {
+          "message_id": "<m0058.2027@mail>",
+          "from": "Priya Nair <events@mcgillventures.ca>",
+          "to": [
+            "maude@lumenfund.vc"
+          ],
+          "cc": [],
+          "date": "2027-01-10T15:53-05:00",
+          "body": "Hi Maude,\n\nI'm Priya from the McGill Ventures events team. On Thursday, February 11 (5-8pm, downtown Montreal) we're hosting Scarlet Pitch, where six early-stage startups pitch to a panel of investors. We'd love to have you as a judge.\n\nWould you be available?\n\nBest,\nPriya Nair\nEvents Associate | McGill Ventures"
+        }
+      ],
+      "subject": "Judging Scarlet Pitch on Feb 11?"
+    },
+    {
+      "thread_id": "th_093",
+      "messages": [
+        {
+          "message_id": "<m0087.2027@mail>",
+          "from": "Léo Tremblay <events@mcgillventures.ca>",
+          "to": [
+            "vleclerc@tidewell.io"
+          ],
+          "cc": [],
+          "date": "2027-01-11T14:44-05:00",
+          "body": "Hi Victor,\n\nI'm Léo from the McGill Ventures events team. We're hosting Scarlet Pitch on Thursday, February 11 (5-8pm), and we'd love for Tidewell to pitch: 5 minutes plus 3 minutes of Q&A in front of Montreal investors.\n\nCould you let us know by January 25 if you're in?\n\nBest,\nLéo Tremblay\nEvents Associate | McGill Ventures"
+        },
+        {
+          "message_id": "<m0088.2027@mail>",
+          "from": "Victor Leclerc <vleclerc@tidewell.io>",
+          "to": [
+            "events@mcgillventures.ca"
+          ],
+          "cc": [],
+          "date": "2027-01-15T20:44-05:00",
+          "body": "We're in! Thanks so much for the opportunity, the team is excited.\n\nVictor Leclerc\nCEO & Co-founder, Tidewell"
+        }
+      ],
+      "subject": "Invitation to pitch at Scarlet Pitch (Feb 11)"
+    }
+  ]
+}

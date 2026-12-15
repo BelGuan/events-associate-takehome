@@ -1,0 +1,41 @@
+{
+  "today": "2027-02-10",
+  "events": [
+    {
+      "id": "winter-mixer",
+      "name": "Winter Founders Mixer",
+      "date": "2027-02-04",
+      "state": "done",
+      "venue": "Sawa House",
+      "photos_link": "https://drive.google.com/drive/folders/1WinterMixer2027-mvc-photos",
+      "attendees": "attendees/winter_mixer.csv"
+    },
+    {
+      "id": "scarlet-pitch",
+      "name": "Scarlet Pitch",
+      "date": "2027-02-11",
+      "time": "17:00-20:00",
+      "state": "tomorrow",
+      "venue": "BDC Espace, Salle Atrium",
+      "venue_contact": "bookings@bdc-espace.ca",
+      "pitch_slots": 6,
+      "run_of_show": "run_of_show/scarlet_pitch.md",
+      "outreach": [
+        "contacts/maya_judges.csv",
+        "contacts/leo_startups.csv",
+        "contacts/priya_tracker.csv"
+      ]
+    },
+    {
+      "id": "women-in-vc",
+      "name": "Women in VC Night",
+      "date": "2027-03-11",
+      "time": "18:00-21:00",
+      "state": "planning",
+      "guests": "60-100",
+      "outside_food_and_drinks": true,
+      "venue_budget_cad": 500,
+      "venue_options": "venues.csv"
+    }
+  ]
+}

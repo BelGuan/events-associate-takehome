@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Camille Laflamme",
+    "org": "Dovetail",
+    "role": "startup",
+    "status": "confirmed"
+  },
+  {
+    "name": "Catherine Pelletier",
+    "org": "Tandem Rx",
+    "role": "startup",
+    "status": "confirmed"
+  },
+  {
+    "name": "Sarah Paquette",
+    "org": "Boreal Ventures",
+    "role": "judge",
+    "status": "confirmed"
+  },
+  {
+    "name": "Wei Silva",
+    "org": "Clearpath Robotics Lab",
+    "role": "startup",
+    "status": "confirmed"
+  },
+  {
+    "name": "Fatima Menon",
+    "org": "Glacier Capital",
+    "role": "judge",
+    "status": "declined"
+  },
+  {
+    "name": "Marie-Ève Fournier",
+    "org": "Arbor Analytics",
+    "role": "startup",
+    "status": "declined"
+  },
+  {
+    "name": "Ivy St-Pierre",
+    "org": "Lantern Legal",
+    "role": "startup",
+    "status": "declined"
+  },
+  {
+    "name": "Laura Mensah",
+    "org": "Pinecrest Fund",
+    "role": "judge",
+    "status": "declined"
+  },
+  {
+    "name": "Oscar Dubois",
+    "org": "Verdun Ventures",
+    "role": "judge",
+    "status": "no_reply"
+  },
+  {
+    "name": "Zoé Moreau",
+    "org": "Ferrous",
+    "role": "startup",
+    "status": "no_reply"
+  },
+  {
+    "name": "Sarah Ahmed",
+    "org": "Riverbend Foods",
+    "role": "startup",
+    "status": "not_contacted"
+  },
+  {
+    "name": "Étienne Lachance",
+    "org": "Vellum",
+    "role": "startup",
+    "status": "not_contacted"
+  },
+  {
+    "name": "Leila Desjardins",
+    "org": "Zephyr Air",
+    "role": "startup",
+    "status": "tentative"
+  },
+  {
+    "name": "Hana Schmidt",
+    "org": "Maisonneuve Partners",
+    "role": "judge",
+    "status": "tentative"
+  },
+  {
+    "name": "Hugo Côté",
+    "org": "Basalt Partners",
+    "role": "judge",
+    "status": "unreachable"
+  },
+  {
+    "name": "Frédéric Paquette",
+    "org": "Umbra Energy",
+    "role": "startup",
+    "status": "unreachable"
+  }
+]
