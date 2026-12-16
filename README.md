@@ -25,6 +25,47 @@ Handle at least two kinds of ask: one question, and one action that needs a huma
 More if you can.
 Pick the ones you think matter most, or bring your own and tell us why.
 
+## How it fits together
+
+```mermaid
+flowchart TB
+  director(["Director"]) -- "plain-English request" --> cc
+  evals["evals/run.py"] -- "same requests, headless" --> cc
+  cc["Claude Code"]
+
+  subgraph plugin["Your plugin: this repo"]
+    direction LR
+    skill["skills/events-associate/SKILL.md<br/>playbook"]
+    hook["hooks/session_start.py<br/>briefing"]
+    server["mcp/server.py<br/>tools"]
+  end
+
+  subgraph disk["Files on disk"]
+    direction LR
+    mem[("memory.jsonl")]
+    ws[("workspace/<br/>gmail, slack, calendar, drive")]
+  end
+
+  person(["A person, in their own terminal"]) --> approve["approve.py"]
+
+  cc -- "runs at session start,<br/>reads what it prints" --> hook
+  cc -- "follows it" --> skill
+  cc -- "calls tools over MCP" --> server
+  hook -- "reads" --> mem
+  server -- "writes" --> mem
+  server -- "reads and changes" --> ws
+  approve -- "the human yes" --> ws
+  evals -. "checks afterward" .-> ws
+```
+
+1. When a session starts, Claude Code runs the hook and reads whatever it prints.
+   That is how a fresh session knows what happened before.
+2. The skill tells Claude how to act as the associate.
+3. `.mcp.json` tells Claude Code to start `mcp/server.py`.
+   Claude can only see or change the workspace through the tools that server offers.
+4. Anything that needs a human yes goes through `approve.py`, which a person runs, never Claude.
+5. `evals/run.py` sends requests to Claude headless, then inspects the files to see what it did.
+
 ## What's in the repo
 
 Work inside these files.
