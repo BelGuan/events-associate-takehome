@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["mcp>=2.3,<3"]
+# dependencies = ["mcp>=2.3,<3", "tzdata"]
 # ///
 """The MCP server: the associate's hands.
 
