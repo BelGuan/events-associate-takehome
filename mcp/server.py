@@ -9,6 +9,7 @@ YOU WRITE: every tool that changes the workspace (drafting email, editing a doc,
 """
 import json
 import os
+import uuid
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -141,6 +142,40 @@ def drive_read_file(file_id: str) -> str:
 
 
 # ---------- YOUR TOOLS: everything that changes the workspace ----------
+
+@mcp.tool()
+def gmail_create_draft(to: str, subject: str, body: str, thread_id: str = "") -> dict:
+    """Save an email as a draft for a person to review. This never sends anything: a person must approve
+    the draft first. `to` is one email address, so make one draft per person. When replying or following up,
+    pass the `thread_id` from gmail_search_threads so the email stays in that conversation."""
+    # Stop bad input early, with a message Claude can act on.
+    if "@" not in to:
+        raise ToolError(f"{to!r} is not an email address. Find it in the sheets or past emails.")
+    if thread_id and not (WORKSPACE / "gmail" / "threads" / f"{thread_id}.json").exists():
+        raise ToolError(f"No thread {thread_id!r}. Get ids from gmail_search_threads.")
+
+    draft_id = "draft-" + uuid.uuid4().hex[:8]
+    # Same shape as the messages in gmail/threads, so an approved draft is easy to turn into a sent email.
+    draft = {
+        "id": draft_id,
+        "message": {
+            "threadId": thread_id,
+            "labelIds": ["DRAFT"],
+            "payload": {
+                "headers": [
+                    {"name": "From", "value": "MVC Events <events@mcgillventures.ca>"},
+                    {"name": "To", "value": to},
+                    {"name": "Subject", "value": subject},
+                ],
+                "body": {"data": body},
+            },
+        },
+    }
+
+    path = WORKSPACE / "gmail" / "drafts" / f"{draft_id}.json"
+    path.write_text(json.dumps(draft, indent=2, ensure_ascii=False), encoding="utf-8")
+    return {"draftId": draft_id, "status": "waiting for human approval, not sent"}
+
 
 
 if __name__ == "__main__":
