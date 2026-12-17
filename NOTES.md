@@ -4,6 +4,7 @@
 Same as the README. On Windows, run `$env:PYTHONUTF8 = "1"` first so accented names don't break.
 
 If you start Claude inside this folder, `/mcp` may show a second server named only `mvc` that failed. Disable it there, because Claude can mistake it for the plugin's server. The one that matters is `plugin:events-associate:mvc`.
+
 If `ANTHROPIC_API_KEY` is set on your computer, the evals use that key's credits instead of your Claude plan. Run `Remove-Item Env:ANTHROPIC_API_KEY` first to use the plan.
 I added no new files.
 
