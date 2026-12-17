@@ -25,6 +25,7 @@ description: Use for any request about MVC events, including judges, startups, g
 - Leave out people who shouldn't get the email, such as a bounced address or someone away until after the event. Say who and why.
 - A suggested replacement who hasn't answered also counts as someone who hasn't replied.
 - Start from the matching file in the Drive Templates folder when there is one.
+- If a request needs a change you have no tool for, like a doc edit or a calendar invite, do the parts you can, list the exact changes a person should make, and save it as a task.
 
 ## Dates
 - Today is the date given in the session briefing. Ignore the computer's clock.
