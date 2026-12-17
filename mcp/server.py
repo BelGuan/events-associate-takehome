@@ -45,7 +45,8 @@ def gmail_search_threads(query: str = "", label: str = "", limit: int = 25) -> l
         if all(w in text for w in words) and (not label or any(label in m["labelIds"] for m in t["messages"])):
             first, last = t["messages"][0], t["messages"][-1]
             hits.append({"threadId": t["id"], "subject": header(first, "Subject"), "participants":
-                         sorted({header(m, "From") for m in t["messages"]}), "messages": len(t["messages"]),
+                         sorted({header(m, "From") for m in t["messages"]}), "to":
+                         sorted({header(m, "To") for m in t["messages"]}), "messages": len(t["messages"]),
                          "lastDate": int(last["internalDate"]), "lastSnippet": last["snippet"]})
     hits.sort(key=lambda h: -h["lastDate"])
     for h in hits:
@@ -174,7 +175,9 @@ def gmail_create_draft(to: str, subject: str, body: str, thread_id: str = "") ->
 
     path = WORKSPACE / "gmail" / "drafts" / f"{draft_id}.json"
     path.write_text(json.dumps(draft, indent=2, ensure_ascii=False), encoding="utf-8")
-    return {"draftId": draft_id, "status": "waiting for human approval, not sent"}
+    return {"draftId": draft_id, "status": "waiting for human approval, not sent",
+            "next": "A person may approve this at any time without you seeing it. If asked whether it was sent, "
+                    "check again with gmail_search_threads, label SENT."}
 
 
 
