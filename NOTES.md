@@ -10,6 +10,7 @@ If you start Claude inside this folder, `/mcp` may show a second server named on
 - **Unclear messages are flagged, not guessed.** Chloé Paquette's email says she is pulling out, but it reads like it came from a startup. The associate suggests checking with her.
 - **The date is fixed to February 10, 2027** to match the sample data. It is set in `session_start.py` and `approve.py`, so real use means changing both.
 - **The agent can draft emails but has no tool to send them.** `gmail_create_draft` only writes to `gmail/drafts/`. I enforced this in code because Claude can ignore an instruction, but it can't use a tool that doesn't exist. A hook also blocks Claude's terminal, file editing and other connected tools, so it can't approve its own drafts. A person approves by running `uv run approve.py` in their own terminal. The trade-off is that Claude can't do other coding work while this plugin is on.
+- **Memory is a list of events plus a fresh look at the inbox.** Drafts, approvals, rejections and open tasks are added to `memory.jsonl` and never changed. Each new session also checks the inbox for replies and new emails, because notes alone go out of date.
 
 ## Where it fails, and how you know
 I asked "Who are our judges tomorrow?" and compared each answer with a list checked against every source. 21 people said yes.
@@ -25,5 +26,8 @@ I asked "Who are our judges tomorrow?" and compared each answer with a list chec
 - **It still makes mistakes in the extra details.** In the last test it said nobody answered Léo on Slack, but Priya had. It also said the venue was over capacity without checking whether the judges were already in the guest count.
 - **Each test is one run,** so I still need evals to show it works reliably.
 - **It said an approved email wasn't sent.** I approved a draft in another window, and Claude answered from memory instead of checking. The draft tool now tells it to search sent mail first. I repeated the test and it answered correctly.
+- **It didn't always save or draft right away.** Asked to nudge people, it first stopped to ask a question and saved nothing, so closing the session would have lost the work. The playbook now says to draft first and save before replying. The next time it still paused once, but it did save.
+- **It can lose details when it updates its notes.** In a follow-up session it got every status right, but dropped the six judges who said yes and aren't on the list. I told the tool to copy over everything still open, but haven't tested that yet.
 
 ## What I would do with another week
+- **Connect it to real Gmail.** The tools would call the Gmail API instead of reading files. Google's draft permission also allows sending, so I would keep that access in a separate service that only sends after a person approves.
